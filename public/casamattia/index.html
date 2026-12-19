@@ -11,10 +11,10 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --green:#0097a7;--green-dark:#006d79;--green-bg:#e0f7fa;
+  --green:#007683;--green-dark:#006d79;--green-bg:#e0f7fa;
   --navy:#0c3b5e;--navy-light:#154e7a;
   --bg:#f5f8fa;--surface:#fff;--border:#dde4e8;
-  --text:#1a1a1a;--muted:#7a756e;
+  --text:#1a1a1a;--muted:#6b665f;
   --bar-h:58px;--tab-h:46px;
 }
 html{scroll-behavior:smooth;font-size:15px}
@@ -27,7 +27,7 @@ html.has-pet .pet-only{display:block}
 /* TOP BAR */
 .topbar{position:fixed;top:0;left:0;right:0;z-index:300;height:var(--bar-h);display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:var(--navy);}
 .brand{font-family:'Fraunces',serif;font-size:.9rem;font-weight:300;color:#fff;letter-spacing:.02em;line-height:1.2;min-width:0;overflow:hidden}
-.brand small{display:block;font-family:'Inter',sans-serif;font-size:10px;font-weight:400;opacity:.6;margin-top:1px}
+.brand small{display:block;font-family:'Inter',sans-serif;font-size:12px;font-weight:400;opacity:.6;margin-top:1px}
 .topbar-right{display:flex;align-items:center;gap:8px}
 .lang-btns{display:flex;gap:3px}
 .lang-btn{padding:3px 10px;font-size:11px;font-weight:500;border:1px solid rgba(255,255,255,.25);border-radius:20px;background:transparent;color:rgba(255,255,255,.7);cursor:pointer;transition:all .15s;}
@@ -38,11 +38,11 @@ html.has-pet .pet-only{display:block}
 #map{position:absolute;inset:0;width:100%;height:100%}
 .map-filters{position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:10;display:flex;gap:5px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-radius:30px;padding:5px 8px;box-shadow:0 2px 12px rgba(0,0,0,.12);overflow-x:auto;max-width:96vw;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
 .map-filters::-webkit-scrollbar{display:none}
-.mf{padding:4px 11px;font-size:11.5px;font-weight:500;border-radius:20px;border:1px solid transparent;background:transparent;color:#555;cursor:pointer;transition:all .15s;white-space:nowrap;}
+.mf{padding:4px 11px;font-size:12px;font-weight:500;border-radius:20px;border:1px solid transparent;background:transparent;color:#555;cursor:pointer;transition:all .15s;white-space:nowrap;}
 .mf.on{color:#fff}
 .mf[data-c="all"].on{background:var(--navy)}
 .mf[data-c="casa"].on{background:#e74c3c}
-.mf[data-c="spiagge"].on{background:#0097a7}
+.mf[data-c="spiagge"].on{background:#007683}
 .mf[data-c="ristoranti"].on{background:#e67e22}
 .mf[data-c="negozi"].on{background:#8e44ad}
 .mf[data-c="supermercato"].on{background:#00838f}
@@ -55,7 +55,7 @@ html.has-pet .pet-only{display:block}
 .wx-l{font-size:11px;opacity:.65}
 
 /* NAV TABS */
-.nav-wrap{position:sticky;top:var(--bar-h);z-index:200;height:var(--tab-h);background:var(--surface);border-bottom:1px solid var(--border);overflow-x:auto;scrollbar-width:none;display:flex;align-items:stretch;transition:background .3s;}
+.nav-wrap{padding:4px 8px;position:sticky;top:var(--bar-h);z-index:200;height:var(--tab-h);background:var(--surface);border-bottom:1px solid var(--border);overflow-x:auto;scrollbar-width:none;display:flex;align-items:stretch;transition:background .3s;}
 .nav-wrap::-webkit-scrollbar{display:none}
 .nav-tabs{display:flex;min-width:max-content;padding:0 10px;align-items:stretch}
 .nt{padding:0 14px;font-size:12px;font-weight:500;color:var(--muted);border-bottom:2px solid transparent;cursor:pointer;white-space:nowrap;transition:all .15s;background:none;border-top:none;border-left:none;border-right:none;display:flex;align-items:center;}
@@ -72,7 +72,7 @@ html.has-pet .pet-only{display:block}
 
 /* CARDS */
 .card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:15px 17px;margin-bottom:9px}
-.clabel{font-size:10.5px;font-weight:600;color:var(--muted);margin-bottom:4px}
+.clabel{font-size:12px;font-weight:600;color:var(--muted);margin-bottom:4px}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
 @media(max-width:400px){.g2{grid-template-columns:1fr}}
 
@@ -91,7 +91,7 @@ html.has-pet .pet-only{display:block}
 .pet-card-head:hover{background:#fef9ec}
 .pet-card-icon{font-size:22px;flex-shrink:0}
 .pet-card-title{font-size:14px;font-weight:600;color:#92400e;line-height:1.3}
-.pet-card-sub{font-size:11.5px;color:#b45309;margin-top:2px;opacity:.85}
+.pet-card-sub{font-size:12px;color:#92400e;margin-top:2px}
 .pet-chev{font-size:11px;color:#b45309;transition:transform .2s;flex-shrink:0;margin-left:auto}
 .pet-card.open .pet-chev{transform:rotate(180deg)}
 .pet-body{max-height:0;overflow:hidden;transition:max-height .35s ease}
@@ -114,9 +114,9 @@ html.has-pet .pet-only{display:block}
 .ci-btn{display:inline-flex;align-items:center;gap:5px;padding:8px 14px;background:var(--green-bg);color:var(--green-dark);border-radius:6px;text-decoration:none;font-size:13px;font-weight:500;border:1px solid var(--green);}
 .ci-btn:hover{background:var(--green);color:#fff}
 .ci-icon{font-size:19px;flex-shrink:0}
-.ci-label{font-size:10.5px;color:var(--muted);font-weight:600;}
+.ci-label{font-size:12px;color:var(--muted);font-weight:600;}
 .ci-val{font-size:.92rem;font-weight:500;margin-top:1px}
-.ci-note{font-size:11px;color:var(--muted);margin-top:2px}
+.ci-note{font-size:12px;color:var(--muted);margin-top:2px}
 .ci-others{margin-bottom:7px}
 .ci-others-trig{width:100%;display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:var(--surface);border:1px solid var(--border);border-radius:8px;cursor:pointer;font-size:12.5px;font-weight:500;color:var(--muted);-webkit-tap-highlight-color:transparent}
 .ci-others-trig:hover{background:var(--green-bg);color:var(--text)}
@@ -165,7 +165,7 @@ html.has-pet .pet-only{display:block}
 /* MAPBOX */
 .mapboxgl-popup-content{font-family:'Inter',sans-serif;border-radius:8px!important;padding:12px 14px!important;box-shadow:0 4px 20px rgba(0,0,0,.15)!important;border-top:3px solid var(--green);min-width:180px;max-width:240px;}
 .pname{font-weight:600;font-size:13px;color:var(--navy);margin-bottom:3px}
-.pcat{font-size:10px;font-weight:600;color:var(--green);margin-bottom:5px}
+.pcat{font-size:12px;font-weight:600;color:var(--green);margin-bottom:5px}
 .pdesc{font-size:12px;color:#555;line-height:1.5}
 .pdesc a{color:var(--green)}
 .mapboxgl-popup-close-button{font-size:16px;color:#999;right:6px;top:4px}
@@ -647,7 +647,7 @@ const map=new mapboxgl.Map({container:'map',style:'mapbox://styles/mapbox/outdoo
 map.addControl(new mapboxgl.NavigationControl({showCompass:false}),'top-right');
 map.addControl(new mapboxgl.AttributionControl({compact:true}));
 
-const CC={casa:'#e74c3c',spiagge:'#0097a7',ristoranti:'#e67e22',negozi:'#8e44ad',supermercato:'#00838f',attivita:'#16a085'};
+const CC={casa:'#e74c3c',spiagge:'#007683',ristoranti:'#e67e22',negozi:'#8e44ad',supermercato:'#00838f',attivita:'#16a085'};
 const CE={casa:`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px;stroke:#fff"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>`,spiagge:`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px;stroke:#fff"><path d="M3 12a9 9 0 0 1 18 0zM12 12v8a2 2 0 0 0 4 0"/></svg>`,ristoranti:`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px;stroke:#fff"><path d="M5 3v8a2 2 0 0 0 2 2 2 2 0 0 0 2-2V3M7 3v18M17 3c-2 2-3 4.5-3 7s1 3 3 3v8"/></svg>`,negozi:`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px;stroke:#fff"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.1a2 2 0 0 0 2-1.5L21 8H6"/></svg>`,supermercato:`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px;stroke:#fff"><path d="M4 9h16l-1-5H5zM5 9v11h14V9M9 20v-6h6v6"/></svg>`,attivita:`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px;stroke:#fff"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>`};
 const CL={
   it:{casa:'casa',spiagge:'spiaggia',ristoranti:'ristorante',negozi:'negozio',supermercato:'supermercato',attivita:'attività'},
