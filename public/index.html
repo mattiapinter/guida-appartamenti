@@ -3,59 +3,59 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Appartamenti Brigadoi</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&display=swap" rel="stylesheet"/>
+<title>Appartamenti Brigadoi · Guida ospiti</title>
+<meta name="description" content="Guida ospiti degli Appartamenti Brigadoi: Casa Tone a Predazzo, Casa Marika e Casa Mattia a Murta Maria, Olbia."/>
+<meta name="theme-color" content="#13261d"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231c4a37'/%3E%3Ccircle cx='23' cy='10' r='4' fill='%23f4b942'/%3E%3Cpath d='M3 27 12 12l6 9 4-5 7 11z' fill='%23fffdf8'/%3E%3C/svg%3E"/>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet"/>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#f5f8fa;color:#1a1a1a;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}
-.wrap{max-width:480px;width:100%;text-align:center}
-.logo{font-size:42px;margin-bottom:16px}
-h1{font-family:'Fraunces',serif;font-size:1.8rem;font-weight:400;color:#0c3b5e;margin-bottom:8px}
-.sub{font-size:14px;color:#6b665f;margin-bottom:40px}
-.cards{display:flex;flex-direction:column;gap:12px}
-.card{display:flex;align-items:center;gap:16px;padding:18px 20px;background:#fff;border:1px solid #dde4e8;border-radius:10px;text-decoration:none;color:#1a1a1a;transition:border-color .15s,box-shadow .15s;}
-.card:hover{border-color:#007683;box-shadow:0 4px 16px rgba(0,151,167,.12)}
-.card-icon{font-size:32px;flex-shrink:0}
-.card-body{text-align:left}
-.card-name{font-family:'Fraunces',serif;font-size:1.1rem;font-weight:400;color:#0c3b5e}
-.card-loc{font-size:12px;color:#6b665f;margin-top:2px}
-.card-arr{font-size:18px;color:#007683;margin-left:auto;flex-shrink:0}
-.foot{margin-top:40px;font-size:12px;color:#6b665f}
+:root{--ink:#13261d;--bg:#f6f1e6;--muted:#4b574f}
+html{font-size:18px}
+body{font-family:'Figtree',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;min-height:100vh;-webkit-text-size-adjust:100%}
+:focus-visible{outline:3px solid #f4b942;outline-offset:3px}
+.top{padding:40px 20px 28px;background:var(--ink);color:#fff}
+.top-in{max-width:680px;margin:0 auto}
+h1{font-family:'Bricolage Grotesque','Figtree',sans-serif;font-size:clamp(2.6rem,12vw,4.2rem);line-height:.95;font-weight:800;letter-spacing:-.035em}
+.top p{margin-top:16px;font-size:1.15rem;max-width:26ch;color:#f1ead8}
+main{max-width:680px;margin:0 auto;padding:20px 16px 56px;display:flex;flex-direction:column;gap:16px}
+.card{display:block;position:relative;overflow:hidden;min-height:210px;padding:24px;border-radius:28px;color:#fff;text-decoration:none;transition:transform .15s}
+.card:active{transform:scale(.985)}
+.card:hover{transform:translateY(-3px)}
+.card h2{font-family:'Bricolage Grotesque','Figtree',sans-serif;font-size:2.1rem;line-height:1;font-weight:800;letter-spacing:-.03em}
+.card .loc{margin-top:8px;font-size:1.05rem;font-weight:600}
+.card .go{position:absolute;left:24px;bottom:22px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 22px;border-radius:16px;font-size:1.1rem;font-weight:700}
+.card .go svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.card svg.art{-webkit-mask-image:linear-gradient(to right,transparent,#000 30%);mask-image:linear-gradient(to right,transparent,#000 30%);position:absolute;right:0;bottom:0;width:62%;height:auto;opacity:.95}
+.tone{background:#1c4a37}.tone .loc{color:#f4b942}.tone .go{background:#f4b942;color:#2a1d00}
+.marika{background:#0a5560}.marika .loc{color:#ffb199}.marika .go{background:#ff8a65;color:#2b0d02}
+.mattia{background:#124a77}.mattia .loc{color:#ffd28a}.mattia .go{background:#ffb74d;color:#2b1a00}
+.foot{max-width:680px;margin:0 auto;padding:0 20px 40px;font-size:1rem;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="logo">⚓</div>
+<header class="top"><div class="top-in">
   <h1>Appartamenti Brigadoi</h1>
-  <p class="sub">Scegli il tuo appartamento per vedere la guida ospiti.</p>
-  <div class="cards">
-    <a class="card" href="/casatone/">
-      <span class="card-icon">⛰️</span>
-      <div class="card-body">
-        <div class="card-name">Casa Tone</div>
-        <div class="card-loc">Predazzo, Val di Fiemme</div>
-      </div>
-      <span class="card-arr">→</span>
-    </a>
-    <a class="card" href="/casamarika/">
-      <span class="card-icon">🏖️</span>
-      <div class="card-body">
-        <div class="card-name">Casa Marika</div>
-        <div class="card-loc">Murta Maria, Olbia, Sardegna</div>
-      </div>
-      <span class="card-arr">→</span>
-    </a>
-    <a class="card" href="/casamattia/">
-      <span class="card-icon">🌊</span>
-      <div class="card-body">
-        <div class="card-name">Casa Mattia</div>
-        <div class="card-loc">Murta Maria, Olbia, Sardegna</div>
-      </div>
-      <span class="card-arr">→</span>
-    </a>
-  </div>
-  <p class="foot">Appartamenti Brigadoi · Predazzo &amp; Sardegna</p>
-</div>
+  <p>Scegli la tua casa per aprire la guida.</p>
+</div></header>
+<main>
+  <a class="card tone" href="/casatone/">
+    <h2>Casa Tone</h2><div class="loc">Predazzo · Val di Fiemme</div>
+    <svg class="art" viewBox="0 0 240 150" aria-hidden="true"><circle cx="190" cy="40" r="20" fill="#f4b942"/><path fill="#3f8a69" d="M0 150V84l58-56 46 46 40-52 96 88v40z"/><path fill="#2b6a50" d="M0 150v-26l52-38 44 36 62-44 82 70v2z"/></svg>
+    <span class="go">Apri la guida <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
+  <a class="card marika" href="/casamarika/">
+    <h2>Casa Marika</h2><div class="loc">Murta Maria · Olbia, Sardegna</div>
+    <svg class="art" viewBox="0 0 240 150" aria-hidden="true"><circle cx="190" cy="44" r="22" fill="#ff8a65"/><path fill="#2b97a3" d="M0 90q30-16 60 0t60 0 60 0 60 0v60H0z"/><path fill="#0f7482" d="M0 116q30-16 60 0t60 0 60 0 60 0v34H0z"/></svg>
+    <span class="go">Apri la guida <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
+  <a class="card mattia" href="/casamattia/">
+    <h2>Casa Mattia</h2><div class="loc">Murta Maria · Olbia, Sardegna</div>
+    <svg class="art" viewBox="0 0 240 150" aria-hidden="true"><circle cx="190" cy="44" r="22" fill="#ffb74d"/><path fill="#3b8ec9" d="M0 90q30-16 60 0t60 0 60 0 60 0v60H0z"/><path fill="#1a6aa3" d="M0 116q30-16 60 0t60 0 60 0 60 0v34H0z"/></svg>
+    <span class="go">Apri la guida <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
+</main>
+<p class="foot">Appartamenti Brigadoi · Predazzo e Sardegna</p>
 </body>
 </html>
