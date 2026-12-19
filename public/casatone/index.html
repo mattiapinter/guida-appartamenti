@@ -23,10 +23,10 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-
 /* TOP BAR */
 .topbar{position:fixed;top:0;left:0;right:0;z-index:300;height:var(--bar-h);display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:var(--navy);}
 .brand{font-family:'Fraunces',serif;font-size:.9rem;font-weight:300;color:#fff;letter-spacing:.02em;line-height:1.2;min-width:0;overflow:hidden}
-.brand small{display:block;font-family:'Inter',sans-serif;font-size:10px;font-weight:400;opacity:.6;letter-spacing:.08em;text-transform:uppercase;margin-top:1px}
+.brand small{display:block;font-family:'Inter',sans-serif;font-size:10px;font-weight:400;opacity:.6;margin-top:1px}
 .topbar-right{display:flex;align-items:center;gap:8px}
 .lang-btns{display:flex;gap:3px}
-.lang-btn{padding:3px 10px;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(255,255,255,.25);border-radius:20px;background:transparent;color:rgba(255,255,255,.7);cursor:pointer;transition:all .15s;}
+.lang-btn{padding:3px 10px;font-size:11px;font-weight:500;border:1px solid rgba(255,255,255,.25);border-radius:20px;background:transparent;color:rgba(255,255,255,.7);cursor:pointer;transition:all .15s;}
 .lang-btn.active{background:var(--green);color:#fff;border-color:var(--green)}
 
 /* SEASON TOGGLE */
@@ -86,7 +86,7 @@ body.summer .s-icon:last-child{opacity:1}
 
 /* CARDS */
 .card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:15px 17px;margin-bottom:9px}
-.clabel{font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.clabel{font-size:10.5px;font-weight:600;color:var(--muted);margin-bottom:4px}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
 .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;min-width:0}
 @media(max-width:400px){.g2{grid-template-columns:1fr}}
@@ -120,7 +120,7 @@ body.summer .s-icon:last-child{opacity:1}
 .ci-btn{display:inline-flex;align-items:center;gap:5px;padding:8px 14px;background:var(--green-bg);color:var(--green-dark);border-radius:6px;text-decoration:none;font-size:13px;font-weight:500;border:1px solid var(--green);}
 .ci-btn:hover{background:var(--green);color:#fff}
 .ci-icon{font-size:19px;flex-shrink:0}
-.ci-label{font-size:10.5px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.ci-label{font-size:10.5px;color:var(--muted);font-weight:600;}
 .ci-val{font-size:.92rem;font-weight:500;margin-top:1px}
 .ci-note{font-size:11px;color:var(--muted);margin-top:2px}
 .ci-em{background:var(--surface);border:1px solid #fca5a5;border-radius:8px;margin-bottom:7px}
@@ -168,7 +168,7 @@ body.winter .summer-only{display:none}
 /* MAPBOX */
 .mapboxgl-popup-content{font-family:'Inter',sans-serif;border-radius:8px!important;padding:12px 14px!important;box-shadow:0 4px 20px rgba(0,0,0,.15)!important;border-top:3px solid var(--green);min-width:180px;max-width:220px;}
 .pname{font-weight:600;font-size:13px;color:var(--navy);margin-bottom:3px}
-.pcat{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin-bottom:5px}
+.pcat{font-size:10px;font-weight:600;color:var(--green);margin-bottom:5px}
 .pdesc{font-size:12px;color:#555;line-height:1.5}
 .pdesc a{color:var(--green)}
 .mapboxgl-popup-close-button{font-size:16px;color:#999;right:6px;top:4px}
@@ -196,15 +196,15 @@ body.winter .summer-only{display:none}
   <div id="map"></div>
   <div class="map-filters">
     <button class="mf on" data-c="all" onclick="filterMap('all',this)"><span data-li="it" class="on">Tutti</span><span data-li="en">All</span><span data-li="de">Alle</span></button>
-    <button class="mf" data-c="casa" onclick="filterMap('casa',this)">🏠 Casa</button>
+    <button class="mf" data-c="casa" onclick="filterMap('casa',this)">Casa</button>
     <button class="mf" data-c="ristoranti" onclick="filterMap('ristoranti',this)">🍽 <span data-li="it" class="on">Ristoranti</span><span data-li="en">Food</span><span data-li="de">Essen</span></button>
-    <button class="mf" data-c="bar" onclick="filterMap('bar',this)">🍸 Bar</button>
-    <button class="mf" data-c="svago" onclick="filterMap('svago',this)">🍺 Pub</button>
+    <button class="mf" data-c="bar" onclick="filterMap('bar',this)">Bar</button>
+    <button class="mf" data-c="svago" onclick="filterMap('svago',this)">Pub</button>
     <button class="mf" data-c="attivita" onclick="filterMap('attivita',this)">🎯 <span data-li="it" class="on">Attività</span><span data-li="en">Activities</span><span data-li="de">Aktivitäten</span></button>
     <button class="mf" data-c="negozi" onclick="filterMap('negozi',this)">🛒 <span data-li="it" class="on">Negozi</span><span data-li="en">Shops</span><span data-li="de">Läden</span></button>
     <button class="mf" data-c="supermercato" onclick="filterMap('supermercato',this)">🏪 <span data-li="it" class="on">Supermercati</span><span data-li="en">Supermarkets</span><span data-li="de">Supermärkte</span></button>
     <button class="mf" data-c="impianti" onclick="filterMap('impianti',this)">⛷ <span data-li="it" class="on">Impianti</span><span data-li="en">Lifts</span><span data-li="de">Lifte</span></button>
-    <button class="mf winter-only" data-c="skibus" onclick="filterMap('skibus',this)">🚌 SkiBus</button>
+    <button class="mf winter-only" data-c="skibus" onclick="filterMap('skibus',this)">SkiBus</button>
     <button class="mf" data-c="noleggio" onclick="filterMap('noleggio',this)">🎿 <span data-li="it" class="on">Noleggio</span><span data-li="en">Rental</span><span data-li="de">Verleih</span></button>
     <button class="mf" data-c="parcheggi" onclick="filterMap('parcheggi',this)">🅿 <span data-li="it" class="on">Parcheggi</span><span data-li="en">Parking</span><span data-li="de">Parken</span></button>
     <button class="mf" data-c="info" onclick="filterMap('info',this)">ℹ️ Info</button>
@@ -220,15 +220,15 @@ body.winter .summer-only{display:none}
 
 <div class="nav-wrap">
   <div class="nav-tabs">
-    <button class="nt on" onclick="goTo('sec-arrival')"><span data-li="it" class="on">🚗 Arrivo</span><span data-li="en">🚗 Arrival</span><span data-li="de">🚗 Ankunft</span></button>
-    <button class="nt" onclick="goTo('sec-checkin')">🕒 Check-in</button>
-    <button class="nt" onclick="goTo('sec-rules')"><span data-li="it" class="on">📋 Regole</span><span data-li="en">📋 Rules</span><span data-li="de">📋 Regeln</span></button>
-    <button class="nt" onclick="goTo('sec-wifi')">📶 Wi-Fi</button>
+    <button class="nt on" onclick="goTo('sec-arrival')"><span data-li="it" class="on">Arrivo</span><span data-li="en">Arrival</span><span data-li="de">Ankunft</span></button>
+    <button class="nt" onclick="goTo('sec-checkin')">Check-in</button>
+    <button class="nt" onclick="goTo('sec-rules')"><span data-li="it" class="on">Regole</span><span data-li="en">Rules</span><span data-li="de">Regeln</span></button>
+    <button class="nt" onclick="goTo('sec-wifi')">Wi-Fi</button>
     <button class="nt" onclick="goTo('sec-casa')">🏠 <span data-li="it" class="on">La casa</span><span data-li="en">The apt</span><span data-li="de">Wohnung</span></button>
-    <button class="nt winter-only" onclick="goTo('sec-ski')">⛷ Ski</button>
+    <button class="nt winter-only" onclick="goTo('sec-ski')">Ski</button>
     <button class="nt summer-only" onclick="goTo('sec-ski')">🌿 <span data-li="it" class="on">Estate</span><span data-li="en">Summer</span><span data-li="de">Sommer</span></button>
-    <button class="nt" onclick="goTo('sec-contacts')"><span data-li="it" class="on">📞 Contatti</span><span data-li="en">📞 Contacts</span><span data-li="de">📞 Kontakte</span></button>
-    <button class="nt" onclick="goTo('sec-review')">⭐ Review</button>
+    <button class="nt" onclick="goTo('sec-contacts')"><span data-li="it" class="on">Contatti</span><span data-li="en">Contacts</span><span data-li="de">Kontakte</span></button>
+    <button class="nt" onclick="goTo('sec-review')">Review</button>
   </div>
 </div>
 
@@ -240,22 +240,22 @@ body.winter .summer-only{display:none}
     <h2 class="sec-title"><span data-li="it" class="on">Arrivo & Parcheggio</span><span data-li="en">Arrival & Parking</span><span data-li="de">Ankunft & Parken</span></h2>
   </div>
   <div data-l="it" class="on">
-    <div class="card"><div class="clabel">🚗 Parcheggio privato</div><div style="font-size:.9rem;margin-top:4px">Il posto auto è davanti alla <strong>porta di legno</strong> nel piazzale sotto casa. Se ti serve un altro posto, ci sono vari parcheggi pubblici in zona: vedi la mappa.</div></div>
-    <div class="card"><div class="clabel">🗑️ Raccolta differenziata</div><div style="font-size:.9rem;margin-top:4px">Puoi lasciare i rifiuti in casa prima di partire, purché siano <strong>ben differenziati</strong>.</div>
-    <a class="btn btn-out" href="https://v4m-vps5.juniper-xs.it/v4web/file?RefOwner=60A7C1BB8B7C4CC69FA07E352EA1FA2C&UUID=F62152996DB24395B3F4DFF060AFEF29" target="_blank" style="margin-top:10px;font-size:12px">🗑️ Guida alla differenziata</a></div>
-    <a class="btn" href="https://maps.google.com/?q=Via+Dante+47,+Predazzo" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">🧭 Naviga verso Casa Tone</a>
+    <div class="card"><div class="clabel">Parcheggio privato</div><div style="font-size:.9rem;margin-top:4px">Il posto auto è davanti alla <strong>porta di legno</strong> nel piazzale sotto casa. Se ti serve un altro posto, ci sono vari parcheggi pubblici in zona: vedi la mappa.</div></div>
+    <div class="card"><div class="clabel">Raccolta differenziata</div><div style="font-size:.9rem;margin-top:4px">Puoi lasciare i rifiuti in casa prima di partire, purché siano <strong>ben differenziati</strong>.</div>
+    <a class="btn btn-out" href="https://v4m-vps5.juniper-xs.it/v4web/file?RefOwner=60A7C1BB8B7C4CC69FA07E352EA1FA2C&UUID=F62152996DB24395B3F4DFF060AFEF29" target="_blank" style="margin-top:10px;font-size:12px">Guida alla differenziata</a></div>
+    <a class="btn" href="https://maps.google.com/?q=Via+Dante+47,+Predazzo" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">Naviga verso Casa Tone</a>
   </div>
   <div data-l="en">
-    <div class="card"><div class="clabel">🚗 Private parking</div><div style="font-size:.9rem;margin-top:4px">The parking spot is in front of the <strong>wooden gate</strong> in the courtyard below the apartment. If you need extra space, there are several public car parks nearby: check the map!</div></div>
-    <div class="card"><div class="clabel">🗑️ Waste sorting</div><div style="font-size:.9rem;margin-top:4px">You can leave sorted waste inside before departing, as long as it is <strong>properly separated</strong>.</div>
-    <a class="btn btn-out" href="https://v4m-vps5.juniper-xs.it/v4web/file?RefOwner=60A7C1BB8B7C4CC69FA07E352EA1FA2C&UUID=F62152996DB24395B3F4DFF060AFEF29" target="_blank" style="margin-top:10px;font-size:12px">🗑️ Waste sorting guide</a></div>
-    <a class="btn" href="https://maps.google.com/?q=Via+Dante+47,+Predazzo" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">🧭 Navigate to Casa Tone</a>
+    <div class="card"><div class="clabel">Private parking</div><div style="font-size:.9rem;margin-top:4px">The parking spot is in front of the <strong>wooden gate</strong> in the courtyard below the apartment. If you need extra space, there are several public car parks nearby: check the map!</div></div>
+    <div class="card"><div class="clabel">Waste sorting</div><div style="font-size:.9rem;margin-top:4px">You can leave sorted waste inside before departing, as long as it is <strong>properly separated</strong>.</div>
+    <a class="btn btn-out" href="https://v4m-vps5.juniper-xs.it/v4web/file?RefOwner=60A7C1BB8B7C4CC69FA07E352EA1FA2C&UUID=F62152996DB24395B3F4DFF060AFEF29" target="_blank" style="margin-top:10px;font-size:12px">Waste sorting guide</a></div>
+    <a class="btn" href="https://maps.google.com/?q=Via+Dante+47,+Predazzo" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">Navigate to Casa Tone</a>
   </div>
   <div data-l="de">
-    <div class="card"><div class="clabel">🚗 Privatparkplatz</div><div style="font-size:.9rem;margin-top:4px">Der Parkplatz befindet sich vor dem <strong>Holztor</strong> im Hof unterhalb der Wohnung. Bei Bedarf gibt es mehrere öffentliche Parkplätze in der Nähe: auf der Karte nachschauen!</div></div>
-    <div class="card"><div class="clabel">🗑️ Mülltrennung</div><div style="font-size:.9rem;margin-top:4px">Müll kann vor der Abreise in der Wohnung gelassen werden, sofern er <strong>korrekt getrennt</strong> ist.</div>
-    <a class="btn btn-out" href="https://v4m-vps5.juniper-xs.it/v4web/file?RefOwner=60A7C1BB8B7C4CC69FA07E352EA1FA2C&UUID=F62152996DB24395B3F4DFF060AFEF29" target="_blank" style="margin-top:10px;font-size:12px">🗑️ Mülltrennung Predazzo</a></div>
-    <a class="btn" href="https://maps.google.com/?q=Via+Dante+47,+Predazzo" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">🧭 Zu Casa Tone navigieren</a>
+    <div class="card"><div class="clabel">Privatparkplatz</div><div style="font-size:.9rem;margin-top:4px">Der Parkplatz befindet sich vor dem <strong>Holztor</strong> im Hof unterhalb der Wohnung. Bei Bedarf gibt es mehrere öffentliche Parkplätze in der Nähe: auf der Karte nachschauen!</div></div>
+    <div class="card"><div class="clabel">Mülltrennung</div><div style="font-size:.9rem;margin-top:4px">Müll kann vor der Abreise in der Wohnung gelassen werden, sofern er <strong>korrekt getrennt</strong> ist.</div>
+    <a class="btn btn-out" href="https://v4m-vps5.juniper-xs.it/v4web/file?RefOwner=60A7C1BB8B7C4CC69FA07E352EA1FA2C&UUID=F62152996DB24395B3F4DFF060AFEF29" target="_blank" style="margin-top:10px;font-size:12px">Mülltrennung Predazzo</a></div>
+    <a class="btn" href="https://maps.google.com/?q=Via+Dante+47,+Predazzo" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">Zu Casa Tone navigieren</a>
   </div>
 </section>
 
@@ -267,7 +267,7 @@ body.winter .summer-only{display:none}
     <div class="card"><div class="clabel">Check-out</div><div style="font-size:.95rem;font-weight:500;margin-top:4px">entro le 10:00</div></div>
   </div>
   <div data-l="it" class="on"><div class="hl">🔑 <strong>Ci troviamo direttamente in appartamento</strong> per le chiavi. Nessuna cassetta, nessuna reception: passiamo noi.<br><small style="color:var(--muted)">Se te ne vai prima, lascia le chiavi sul tavolo della cucina e tira la porta. Non serve chiudere a chiave.</small></div></div>
-  <div data-l="en"><div class="hl">🔑 <strong>We will meet you at the apartment</strong> for the keys. No lockboxes, no reception — we come to you.<br><small style="color:var(--muted)">If you need to leave before we meet, put the keys on the kitchen table and pull the door shut. No need to lock it.</small></div></div>
+  <div data-l="en"><div class="hl">🔑 <strong>We will meet you at the apartment</strong> for the keys. No lockboxes, no reception, we come to you.<br><small style="color:var(--muted)">If you need to leave before we meet, put the keys on the kitchen table and pull the door shut. No need to lock it.</small></div></div>
   <div data-l="de"><div class="hl">🔑 <strong>Wir kommen direkt zu Ihnen in die Wohnung</strong> mit den Schlüsseln. Keine Rezeption, kein Schlüsseltresor.<br><small style="color:var(--muted)">Falls Sie früher abreisen, legen Sie die Schlüssel auf den Küchentisch und ziehen Sie die Tür zu. Abschließen ist nicht nötig.</small></div></div>
 </section>
 
@@ -358,8 +358,8 @@ body.winter .summer-only{display:none}
     <button class="acc-trig" onclick="accToggle(this)"><span class="acc-left"><span style="font-size:18px">🌡️</span><span data-li="it" class="on">Riscaldamento</span><span data-li="en">Heating</span><span data-li="de">Heizung</span></span><span class="acc-chev">▼</span></button>
     <div class="acc-body"><div class="acc-inner">
       <div data-l="it" class="on">Il termostato è <strong>sopra il modem, a destra della porta del soggiorno</strong>. Di norma è impostato a 20°C.<br><br><strong>Come regolarlo:</strong> premi al centro, appariranno le frecce ↑↓. Ricordati di abbassarlo o spegnerlo quando esci.</div>
-      <div data-l="en">The thermostat is <strong>above the modem, to the right of the living room door</strong>. Default is 20°C.<br><br><strong>To adjust:</strong> press the centre — arrows ↑↓ will appear. Please turn it down or off when you go out.</div>
-      <div data-l="de">Der Thermostat ist <strong>über dem Modem, rechts von der Wohnzimmertür</strong>. Standard: 20°C.<br><br><strong>Regulieren:</strong> Mitte drücken — Pfeile ↑↓ erscheinen. Beim Verlassen bitte herunterregeln oder ausschalten.</div>
+      <div data-l="en">The thermostat is <strong>above the modem, to the right of the living room door</strong>. Default is 20°C.<br><br><strong>To adjust:</strong> press the centre, arrows ↑↓ will appear. Please turn it down or off when you go out.</div>
+      <div data-l="de">Der Thermostat ist <strong>über dem Modem, rechts von der Wohnzimmertür</strong>. Standard: 20°C.<br><br><strong>Regulieren:</strong> Mitte drücken, Pfeile ↑↓ erscheinen. Beim Verlassen bitte herunterregeln oder ausschalten.</div>
     </div></div>
   </div>
   <div class="acc-item">
@@ -373,9 +373,9 @@ body.winter .summer-only{display:none}
   <div class="acc-item">
     <button class="acc-trig" onclick="accToggle(this)"><span class="acc-left"><span style="font-size:18px">☕</span><span data-li="it" class="on">Macchina del caffè</span><span data-li="en">Coffee machine</span><span data-li="de">Kaffeemaschine</span></span><span class="acc-chev">▼</span></button>
     <div class="acc-body"><div class="acc-inner">
-      <div data-l="it" class="on">È una <strong>Lavazza A Modo Mio</strong>. Estrai il cassetto, inserisci la cialda e richiudilo. Metti la tazza sotto e premi il pulsante in alto: aspetta che smetta di lampeggiare. Quando la luce diventa fissa, premilo di nuovo per avviare il caffè — premi ancora una volta per fermarlo al livello che preferisci. Le capsule di scorta sono nel pensile sopra la macchinetta.</div>
-      <div data-l="en">It is a <strong>Lavazza A Modo Mio</strong>. Pull out the drawer, insert a capsule and close it. Place your cup underneath and press the top button: wait for it to stop blinking. When the light stays solid, press again to start the coffee — press once more to stop it at your preferred level. Spare capsules are in the cabinet above the machine.</div>
-      <div data-l="de">Es ist eine <strong>Lavazza A Modo Mio</strong>. Schublade herausziehen, Kapsel einlegen, schließen. Tasse hinstellen und den Knopf oben drücken: warten bis er aufhört zu blinken. Wenn das Licht dauerhaft leuchtet, erneut drücken um den Kaffee zu starten — nochmals drücken um ihn nach Wunsch zu stoppen. Ersatzkapseln im Schrank über der Maschine.</div>
+      <div data-l="it" class="on">È una <strong>Lavazza A Modo Mio</strong>. Estrai il cassetto, inserisci la cialda e richiudilo. Metti la tazza sotto e premi il pulsante in alto: aspetta che smetta di lampeggiare. Quando la luce diventa fissa, premilo di nuovo per avviare il caffè, premi ancora una volta per fermarlo al livello che preferisci. Le capsule di scorta sono nel pensile sopra la macchinetta.</div>
+      <div data-l="en">It is a <strong>Lavazza A Modo Mio</strong>. Pull out the drawer, insert a capsule and close it. Place your cup underneath and press the top button: wait for it to stop blinking. When the light stays solid, press again to start the coffee, press once more to stop it at your preferred level. Spare capsules are in the cabinet above the machine.</div>
+      <div data-l="de">Es ist eine <strong>Lavazza A Modo Mio</strong>. Schublade herausziehen, Kapsel einlegen, schließen. Tasse hinstellen und den Knopf oben drücken: warten bis er aufhört zu blinken. Wenn das Licht dauerhaft leuchtet, erneut drücken um den Kaffee zu starten, nochmals drücken um ihn nach Wunsch zu stoppen. Ersatzkapseln im Schrank über der Maschine.</div>
     </div></div>
   </div>
   <div class="acc-item">
@@ -399,47 +399,47 @@ body.winter .summer-only{display:none}
   </div>
   <!-- WINTER -->
   <div data-l="it" class="on winter-only">
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🏔 Comprensori sciistici</div><div style="font-size:13.5px;margin-top:8px;display:flex;flex-direction:column;gap:10px">
-      <div><strong>Ski Center Latemar</strong> — Il più grande della Val di Fiemme con 48 km di piste. Raggiungibile in SkiBus. Attenzione: il rientro è su <em>pista rossa</em>.</div>
-      <div><strong>Alpe Lusia Bellamonte</strong> — Perfetto per imparare, rientro su pista blu. Percorso "Giro d'Ali" per famiglie.</div>
-      <div><strong>Alpe Cermis</strong> — A Cavalese, in auto. Cabinovia panoramica e Cermislandia per i bambini.</div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">Comprensori sciistici</div><div style="font-size:13.5px;margin-top:8px;display:flex;flex-direction:column;gap:10px">
+      <div><strong>Ski Center Latemar</strong>: il più grande della Val di Fiemme con 48 km di piste. Raggiungibile in SkiBus. Attenzione: il rientro è su <em>pista rossa</em>.</div>
+      <div><strong>Alpe Lusia Bellamonte</strong>: Perfetto per imparare, rientro su pista blu. Percorso "Giro d'Ali" per famiglie.</div>
+      <div><strong>Alpe Cermis</strong>: A Cavalese, in auto. Cabinovia panoramica e Cermislandia per i bambini.</div>
     </div></div>
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🚌 SkiBus</div><div style="font-size:13.5px;margin-top:5px">Fermate in <strong>Piazza</strong> e all'<strong>Hotel Ancora</strong>, visibili sulla mappa. Meno di 5 minuti a piedi.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/it/territorio/mobilita/skibus" target="_blank">🚌 Orari SkiBus</a></div>
-    <div class="card"><div class="clabel">❄️ Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Ciaspole, degustazioni locali, passeggiate guidate. Con la Guest Card hai anche il <strong>10% di sconto</strong> da Local Motion Rent.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/it" target="_blank">🏔 Scopri le esperienze</a></div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">SkiBus</div><div style="font-size:13.5px;margin-top:5px">Fermate in <strong>Piazza</strong> e all'<strong>Hotel Ancora</strong>, visibili sulla mappa. Meno di 5 minuti a piedi.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/it/territorio/mobilita/skibus" target="_blank">Orari SkiBus</a></div>
+    <div class="card"><div class="clabel">Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Ciaspole, degustazioni locali, passeggiate guidate. Con la Guest Card hai anche il <strong>10% di sconto</strong> da Local Motion Rent.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/it" target="_blank">Scopri le esperienze</a></div>
   </div>
   <div data-l="en" class="winter-only">
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🏔 Ski areas</div><div style="font-size:13.5px;margin-top:8px;display:flex;flex-direction:column;gap:10px">
-      <div><strong>Ski Center Latemar</strong> — 48 km, the largest in the valley. SkiBus from home. Return run is <em>red</em> — heads up.</div>
-      <div><strong>Alpe Lusia Bellamonte</strong> — Great for beginners, blue return run. "Giro d'Ali" family trail.</div>
-      <div><strong>Alpe Cermis</strong> — Cavalese, by car. Panoramic gondola and Cermislandia for kids.</div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">Ski areas</div><div style="font-size:13.5px;margin-top:8px;display:flex;flex-direction:column;gap:10px">
+      <div><strong>Ski Center Latemar</strong>: 48 km, the largest in the valley. SkiBus from home. Return run is <em>red</em> — heads up.</div>
+      <div><strong>Alpe Lusia Bellamonte</strong>: Great for beginners, blue return run. "Giro d'Ali" family trail.</div>
+      <div><strong>Alpe Cermis</strong>: Cavalese, by car. Panoramic gondola and Cermislandia for kids.</div>
     </div></div>
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🚌 SkiBus</div><div style="font-size:13.5px;margin-top:5px">Stops at <strong>Piazza</strong> and <strong>Hotel Ancora</strong>, visible on the map. Under 5 minutes on foot.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/it/territorio/mobilita/skibus" target="_blank">🚌 SkiBus Timetables</a></div>
-    <div class="card"><div class="clabel">❄️ Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Snowshoe hikes, local tastings, guided walks. Guest Card also gives you <strong>10% off</strong> at Local Motion Rent.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/en" target="_blank">🏔 Explore experiences</a></div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">SkiBus</div><div style="font-size:13.5px;margin-top:5px">Stops at <strong>Piazza</strong> and <strong>Hotel Ancora</strong>, visible on the map. Under 5 minutes on foot.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/it/territorio/mobilita/skibus" target="_blank">SkiBus Timetables</a></div>
+    <div class="card"><div class="clabel">Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Snowshoe hikes, local tastings, guided walks. Guest Card also gives you <strong>10% off</strong> at Local Motion Rent.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/en" target="_blank">Explore experiences</a></div>
   </div>
   <div data-l="de" class="winter-only">
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🏔 Skigebiete</div><div style="font-size:13.5px;margin-top:8px;display:flex;flex-direction:column;gap:10px">
-      <div><strong>Ski Center Latemar</strong> — 48 km, größtes Skigebiet im Tal. SkiBus ab Haus. Heimfahrtspiste ist <em>rot</em> — bitte beachten.</div>
-      <div><strong>Alpe Lusia Bellamonte</strong> — Ideal für Anfänger, blaue Heimfahrtspiste. Familienweg "Giro d'Ali".</div>
-      <div><strong>Alpe Cermis</strong> — Cavalese, mit dem Auto. Panorama-Gondelbahn und Cermislandia für Kinder.</div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">Skigebiete</div><div style="font-size:13.5px;margin-top:8px;display:flex;flex-direction:column;gap:10px">
+      <div><strong>Ski Center Latemar</strong>: 48 km, größtes Skigebiet im Tal. SkiBus ab Haus. Heimfahrtspiste ist <em>rot</em> — bitte beachten.</div>
+      <div><strong>Alpe Lusia Bellamonte</strong>: Ideal für Anfänger, blaue Heimfahrtspiste. Familienweg "Giro d'Ali".</div>
+      <div><strong>Alpe Cermis</strong>: Cavalese, mit dem Auto. Panorama-Gondelbahn und Cermislandia für Kinder.</div>
     </div></div>
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🚌 SkiBus</div><div style="font-size:13.5px;margin-top:5px">Haltestellen am <strong>Piazza</strong> und <strong>Hotel Ancora</strong>, auf der Karte sichtbar. Unter 5 Gehminuten.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/it/territorio/mobilita/skibus" target="_blank">🚌 SkiBus Fahrpläne</a></div>
-    <div class="card"><div class="clabel">❄️ Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Schneeschuhtouren, Verkostungen, Naturführungen. Mit der Guest Card auch <strong>10% Rabatt</strong> bei Local Motion Rent.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/de" target="_blank">🏔 Erlebnisse entdecken</a></div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">SkiBus</div><div style="font-size:13.5px;margin-top:5px">Haltestellen am <strong>Piazza</strong> und <strong>Hotel Ancora</strong>, auf der Karte sichtbar. Unter 5 Gehminuten.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/it/territorio/mobilita/skibus" target="_blank">SkiBus Fahrpläne</a></div>
+    <div class="card"><div class="clabel">Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Schneeschuhtouren, Verkostungen, Naturführungen. Mit der Guest Card auch <strong>10% Rabatt</strong> bei Local Motion Rent.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/de" target="_blank">Erlebnisse entdecken</a></div>
   </div>
   <!-- SUMMER -->
   <div data-l="it" class="on summer-only">
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🚵 Bike & E-Bike</div><div style="font-size:13.5px;margin-top:5px">La Val di Fiemme è percorsa dalla <strong>Ciclovia dell'Avisio</strong>, pista ciclabile che attraversa tutta la valle, perfetta per tutti i livelli. Noleggio bici ed e-bike da <strong>Local Motion Rent</strong> (10% sconto con Guest Card).</div></div>
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🥾 Escursioni</div><div style="font-size:13.5px;margin-top:5px">Gli impianti di <strong>Alpe Lusia</strong> e <strong>Alpe Cermis</strong> sono aperti anche d'estate e portano direttamente in quota tra sentieri, rifugi e panorami sulle Dolomiti. Malga Venegia è una tappa imperdibile.</div></div>
-    <div class="card"><div class="clabel">🌿 Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Escursioni guidate, degustazioni di prodotti locali, ingresso agli impianti e molto altro, tutto incluso o scontato con la Guest Card.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/it" target="_blank">🏔 Scopri le esperienze estive</a></div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">Bike & E-Bike</div><div style="font-size:13.5px;margin-top:5px">La Val di Fiemme è percorsa dalla <strong>Ciclovia dell'Avisio</strong>, pista ciclabile che attraversa tutta la valle, perfetta per tutti i livelli. Noleggio bici ed e-bike da <strong>Local Motion Rent</strong> (10% sconto con Guest Card).</div></div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">Escursioni</div><div style="font-size:13.5px;margin-top:5px">Gli impianti di <strong>Alpe Lusia</strong> e <strong>Alpe Cermis</strong> sono aperti anche d'estate e portano direttamente in quota tra sentieri, rifugi e panorami sulle Dolomiti. Malga Venegia è una tappa imperdibile.</div></div>
+    <div class="card"><div class="clabel">Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Escursioni guidate, degustazioni di prodotti locali, ingresso agli impianti e molto altro, tutto incluso o scontato con la Guest Card.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/it" target="_blank">Scopri le esperienze estive</a></div>
   </div>
   <div data-l="en" class="summer-only">
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🚵 Bike & E-Bike</div><div style="font-size:13.5px;margin-top:5px">Val di Fiemme is crossed by the <strong>Ciclovia dell'Avisio</strong>, a cycle path through the entire valley, suitable for all levels. Bike and e-bike rental at <strong>Local Motion Rent</strong> (10% off with Guest Card).</div></div>
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🥾 Hiking</div><div style="font-size:13.5px;margin-top:5px"><strong>Alpe Lusia</strong> and <strong>Alpe Cermis</strong> lifts run in summer too, taking you straight up to trails, mountain huts and Dolomite views. Malga Venegia is a must.</div></div>
-    <div class="card"><div class="clabel">🌿 Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Guided hikes, local tastings, lift access and much more, all included or discounted with the Guest Card.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/en" target="_blank">🏔 Summer experiences</a></div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">Bike & E-Bike</div><div style="font-size:13.5px;margin-top:5px">Val di Fiemme is crossed by the <strong>Ciclovia dell'Avisio</strong>, a cycle path through the entire valley, suitable for all levels. Bike and e-bike rental at <strong>Local Motion Rent</strong> (10% off with Guest Card).</div></div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">Hiking</div><div style="font-size:13.5px;margin-top:5px"><strong>Alpe Lusia</strong> and <strong>Alpe Cermis</strong> lifts run in summer too, taking you straight up to trails, mountain huts and Dolomite views. Malga Venegia is a must.</div></div>
+    <div class="card"><div class="clabel">Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Guided hikes, local tastings, lift access and much more, all included or discounted with the Guest Card.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/en" target="_blank">Summer experiences</a></div>
   </div>
   <div data-l="de" class="summer-only">
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🚵 Bike & E-Bike</div><div style="font-size:13.5px;margin-top:5px">Das Val di Fiemme wird von der <strong>Ciclovia dell'Avisio</strong> durchquert, ein Radweg durch das gesamte Tal, für alle Niveaus geeignet. Fahrrad- und E-Bike-Verleih bei <strong>Local Motion Rent</strong> (10% Rabatt mit Guest Card).</div></div>
-    <div class="card" style="margin-bottom:9px"><div class="clabel">🥾 Wandern</div><div style="font-size:13.5px;margin-top:5px">Die Lifte von <strong>Alpe Lusia</strong> und <strong>Alpe Cermis</strong> fahren auch im Sommer direkt hinauf zu Wanderwegen, Hütten und Dolomitenblick. Malga Venegia ist ein Muss.</div></div>
-    <div class="card"><div class="clabel">🌿 Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Geführte Wanderungen, lokale Verkostungen, Liftnutzung und mehr, alles inklusive oder vergünstigt mit der Guest Card.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/de" target="_blank">🏔 Sommererlebnisse</a></div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">Bike & E-Bike</div><div style="font-size:13.5px;margin-top:5px">Das Val di Fiemme wird von der <strong>Ciclovia dell'Avisio</strong> durchquert, ein Radweg durch das gesamte Tal, für alle Niveaus geeignet. Fahrrad- und E-Bike-Verleih bei <strong>Local Motion Rent</strong> (10% Rabatt mit Guest Card).</div></div>
+    <div class="card" style="margin-bottom:9px"><div class="clabel">Wandern</div><div style="font-size:13.5px;margin-top:5px">Die Lifte von <strong>Alpe Lusia</strong> und <strong>Alpe Cermis</strong> fahren auch im Sommer direkt hinauf zu Wanderwegen, Hütten und Dolomitenblick. Malga Venegia ist ein Muss.</div></div>
+    <div class="card"><div class="clabel">Fiemme Cembra Guest Card</div><div style="font-size:13.5px;margin-top:5px">Geführte Wanderungen, lokale Verkostungen, Liftnutzung und mehr, alles inklusive oder vergünstigt mit der Guest Card.</div><a class="btn btn-out" style="margin-top:10px" href="https://www.visitfiemme.it/de" target="_blank">Sommererlebnisse</a></div>
   </div>
 </section>
 
@@ -456,18 +456,18 @@ body.winter .summer-only{display:none}
     </div>
     <div class="ci-actions" id="mattia-actions">
       <a class="ci-btn" href="tel:+393491368343">📞 <span data-li="it" class="on">Chiama</span><span data-li="en">Call</span><span data-li="de">Anrufen</span></a>
-      <a class="ci-btn" href="https://wa.me/393491368343" target="_blank">💬 WhatsApp</a>
+      <a class="ci-btn" href="https://wa.me/393491368343" target="_blank">WhatsApp</a>
     </div>
   </div>
   <div class="ci-exp">
     <div class="ci-hd" onclick="ciToggle('andrea')">
       <span class="ci-icon">👤</span>
-      <div style="flex:1"><div class="ci-label">Andrea</div><div class="ci-val">+39 348 760 0318</div><div class="ci-note"><span data-li="it" class="on">Tocca per contattare</span><span data-li="en">WhatsApp only — he will translate 🙂</span><span data-li="de">Nur WhatsApp — er übersetzt 🙂</span></div></div>
+      <div style="flex:1"><div class="ci-label">Andrea</div><div class="ci-val">+39 348 760 0318</div><div class="ci-note"><span data-li="it" class="on">Tocca per contattare</span><span data-li="en">WhatsApp only, he will translate 🙂</span><span data-li="de">Nur WhatsApp, er übersetzt 🙂</span></div></div>
       <span class="ci-arr" id="andrea-arr">▼</span>
     </div>
     <div class="ci-actions" id="andrea-actions">
-      <span data-l="it" class="on"><a class="ci-btn" href="tel:+393487600318">📞 Chiama</a></span>
-      <a class="ci-btn" href="https://wa.me/393487600318" target="_blank">💬 WhatsApp</a>
+      <span data-l="it" class="on"><a class="ci-btn" href="tel:+393487600318">Chiama</a></span>
+      <a class="ci-btn" href="https://wa.me/393487600318" target="_blank">WhatsApp</a>
     </div>
   </div>
   <div class="ci-em"><a href="tel:112"><span class="ci-icon">🚨</span><div><div class="ci-label"><span data-li="it" class="on">Emergenze</span><span data-li="en">Emergency</span><span data-li="de">Notruf</span></div><div class="ci-val">112</div></div></a></div>
@@ -503,7 +503,7 @@ body.winter .summer-only{display:none}
     <span data-li="de">Wir sind eine Familie aus Predazzo mit Ferienwohnungen auch auf Sardinien. Wenn Sie den richtigen Ort für Ihren nächsten Urlaub suchen, schauen Sie rein.</span>
   </p>
   <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:16px">
-    <span style="background:rgba(255,255,255,.12);padding:4px 12px;border-radius:20px;font-size:12px">⛰️ Val di Fiemme</span>
+    <span style="background:rgba(255,255,255,.12);padding:4px 12px;border-radius:20px;font-size:12px">Val di Fiemme</span>
     <span style="background:rgba(255,255,255,.12);padding:4px 12px;border-radius:20px;font-size:12px">🏖️ <span data-li="it" class="on">Sardegna</span><span data-li="en">Sardinia</span><span data-li="de">Sardinien</span></span>
   </div>
   <a href="https://appartamentibrigadoi.kross.travel" target="_blank"
@@ -593,11 +593,12 @@ const CE={casa:'🏠',ristoranti:'🍽',bar:'🍸',svago:'🍺',attivita:'🎯',
 const CL={it:{casa:'casa',ristoranti:'ristorante',bar:'bar',svago:'pub / svago',attivita:'attività',negozi:'negozio',supermercato:'supermercato',impianti:'impianti',skibus:'skibus',parcheggi:'parcheggio',noleggio:'noleggio',info:'info'},en:{casa:'home',ristoranti:'restaurant',bar:'bar',svago:'pub / nightlife',attivita:'activities',negozi:'shop',supermercato:'supermarket',impianti:'ski area / lift',skibus:'skibus',parcheggi:'parking',noleggio:'rental',info:'info'},de:{casa:'zuhause',ristoranti:'restaurant',bar:'bar',svago:'pub / nightlife',attivita:'aktivitäten',negozi:'geschäft',supermercato:'supermarkt',impianti:'skigebiet / lift',skibus:'skibus',parcheggi:'parkplatz',noleggio:'verleih',info:'info'}};
 
 const PLACES=[
-  {cat:'casa',lng:11.6017093,lat:46.3137803,it:{name:'Casa \u2764\ufe0f Tone',desc:'Via Dante 47 \u2014 casa vostra per questi giorni.'},en:{name:'Casa \u2764\ufe0f Tone',desc:'Via Dante 47 \u2014 your home for the next few days.'},de:{name:'Casa \u2764\ufe0f Tone',desc:'Via Dante 47 \u2014 Ihr Zuhause f\u00fcr die n\u00e4chsten Tage.'}},
+  {cat:'casa',lng:11.6017093,lat:46.3137803,it:{name:'Casa \u2764\ufe0f Tone',desc:'Via Dante 47, casa vostra per questi giorni.'},en:{name:'Casa \u2764\ufe0f Tone',desc:'Via Dante 47, your home for the next few days.'},de:{name:'Casa \u2764\ufe0f Tone',desc:'Via Dante 47, Ihr Zuhause f\u00fcr die n\u00e4chsten Tage.'}},
   {cat:'svago',lng:11.598915,lat:46.3166098,it:{name:'Poldo Pub',desc:'Pub, cucina e serata. Si mangia fino a mezzanotte, si beve fino a tardi. Hamburger, piadine e birre artigianali.'},en:{name:'Poldo Pub',desc:'Pub, food and good times. Kitchen open until midnight, drinks until late. Burgers, piadine and craft beers.'},de:{name:'Poldo Pub',desc:'Pub, Essen und Stimmung. Küche bis Mitternacht, Getränke bis spät. Burger, Piadine und Craft-Bier.'}},
   {cat:'ristoranti',lng:11.6065943,lat:46.2979202,it:{name:'Ristorante Bar Miola',desc:'Cucina tipica trentina in un locale moderno e accogliente.'},en:{name:'Ristorante Bar Miola',desc:'Traditional Trentino cuisine in a modern, welcoming setting.'},de:{name:'Ristorante Bar Miola',desc:'Trentiner K\u00fcche in modernem, gem\u00fctlichem Ambiente.'}},
   {cat:'ristoranti',lng:11.7960606,lat:46.322073,it:{name:'Malga Venegia',desc:'Vale il viaggio. Panorama sulle Pale di San Martino, tosela alla piastra da non perdere. Meglio prima del tramonto.'},en:{name:'Malga Venegia',desc:'Worth the drive. Stunning views of the Pale di San Martino, grilled tosela cheese is a must. Best at sunset.'},de:{name:'Malga Venegia',desc:'Den Ausflug wert. Blick auf die Pale di San Martino, gegrillte Tosela nicht verpassen. Am sch\u00f6nsten bei Sonnenuntergang.'}},
   {cat:'ristoranti',lng:11.5574972,lat:46.3312877,it:{name:'In.Treska',desc:'Chalet direttamente sulle piste del Latemar. Ottima carne e atmosfera da rifugio.'},en:{name:'In.Treska',desc:'Chalet right on the Latemar slopes. Great meat dishes and alpine refuge atmosphere.'},de:{name:'In.Treska',desc:'Chalet direkt an den Latemar-Pisten. Gutes Fleisch und Schutzhütten-Feeling.'}},
+  {cat:'ristoranti',lng:11.5974802,lat:46.3154666,it:{name:'Villa Mel\u00ec',desc:'Ristorante e pizzeria dell\'hotel, in Corso Dolomiti. Cucina trentina rivisitata e pizza al metro da dividere.'},en:{name:'Villa Mel\u00ec',desc:'The hotel\'s restaurant and pizzeria on Corso Dolomiti. Modern Trentino cooking and pizza by the metre to share.'},de:{name:'Villa Mel\u00ec',desc:'Restaurant und Pizzeria des Hotels am Corso Dolomiti. Modern interpretierte Trentiner K\u00fcche und Pizza am Meter zum Teilen.'}},
   {cat:'ristoranti',lng:11.6013091,lat:46.314244,it:{name:"Pizzeria L'Incontro",desc:'A due passi da casa. Pizza in un antico v\u00f3lto storico restaurato. Molto caratteristica.'},en:{name:"Pizzeria L'Incontro",desc:'A short walk from home. Pizza in a restored historic stone vault. Full of character.'},de:{name:"Pizzeria L'Incontro",desc:'Fu\u00dfl\u00e4ufig. Pizza in einem restaurierten historischen Gew\u00f6lbekeller. Sehr stimmungsvoll.'}},
   {cat:'ristoranti',lng:11.665027,lat:46.3128297,it:{name:'Terrazza Lagorai Pizzeria',desc:'La nostra pizzeria preferita. Stile napoletano, impasto leggero e ingredienti freschi.'},en:{name:'Terrazza Lagorai Pizzeria',desc:'Our favourite pizzeria. Neapolitan-style, light dough and fresh toppings. Highly recommended.'},de:{name:'Terrazza Lagorai Pizzeria',desc:'Unsere Lieblingspizzeria. Neapolitanischer Stil, leichter Teig, frische Zutaten.'}},
   {cat:'ristoranti',lng:11.597757,lat:46.317861,it:{name:'Eat&Roll Street Food',desc:'Street food di qualit\u00e0 dentro l\'Hotel Montanara. Panzerotti pugliesi, pucce, burger e poke. Cucina aperta la sera, sabato e domenica anche a pranzo.'},en:{name:'Eat&Roll Street Food',desc:'Quality street food inside Hotel Montanara. Pugliese panzerotti, pucce, burgers and poke. Open for dinner, also lunch on weekends.'},de:{name:'Eat&Roll Street Food',desc:'Hochwertiges Street Food im Hotel Montanara. Panzerotti, Pucce, Burger und Poke. Abends ge\u00f6ffnet, am Wochenende auch mittags.'}},
@@ -618,6 +619,7 @@ const PLACES=[
   {cat:'negozi',lng:11.5854841,lat:46.2981968,it:{name:'Shop & Bistrot Caseificio',desc:'Nuovo punto vendita con formaggi e prodotti tipici.'},en:{name:'Shop & Bistrot Caseificio',desc:'New dairy shop with cheeses and local specialty products.'},de:{name:'Shop & Bistrot Caseificio',desc:'Neuer Laden mit K\u00e4se und lokalen Spezialit\u00e4ten.'}},
   {cat:'negozi',lng:11.6001522,lat:46.3135314,it:{name:'Altrea Gelateria',desc:'Gelateria artigianale con gusti creativi e materie prime di qualit\u00e0. Il gusto Sachertorte \u00e8 leggendario. Aperta dal pomeriggio.'},en:{name:'Altrea Gelateria',desc:'Artisan ice cream shop with creative flavours and top-quality ingredients. The Sachertorte flavour is legendary. Open from the afternoon.'},de:{name:'Altrea Gelateria',desc:'Handwerkliche Eisdiele mit kreativen Sorten und hochwertigen Zutaten. Der Sachertorten-Geschmack ist legend\u00e4r. Ab dem Nachmittag ge\u00f6ffnet.'}},
   {cat:'supermercato',lng:11.6010848,lat:46.312982,it:{name:'Coop',desc:"5 minuti a piedi. Ben fornito per la spesa quotidiana."},en:{name:'Coop',desc:'5 minutes on foot. Well stocked for everyday shopping.'},de:{name:'Coop',desc:'5 Gehminuten. Gut sortiert f\u00fcr den t\u00e4glichen Einkauf.'}},
+  {cat:'supermercato',lng:11.5931994,lat:46.303828,it:{name:'Eurospin',desc:'Nuovo discount aperto a dicembre 2026, in via Fiamme Gialle. Prezzi bassi per la spesa grossa, pochi minuti in auto.'},en:{name:'Eurospin',desc:'New discount supermarket, opened December 2026 on via Fiamme Gialle. Low prices for the big shop, a few minutes by car.'},de:{name:'Eurospin',desc:'Neuer Discounter, im Dezember 2026 in der Via Fiamme Gialle er\u00f6ffnet. G\u00fcnstig f\u00fcr den Gro\u00dfeinkauf, wenige Autominuten.'}},
   {cat:'supermercato',lng:11.5930762,lat:46.3034772,it:{name:'Supermercato Poli',desc:'Il pi\u00f9 grande della zona, pochi minuti in auto.'},en:{name:'Supermercato Poli',desc:'The largest in the area, a few minutes by car.'},de:{name:'Supermercato Poli',desc:'Der gr\u00f6\u00dfte Supermarkt der Gegend, wenige Autominuten.'}},
   {cat:'impianti',lng:11.602024,lat:46.32767,it:{name:'Ski Center Latemar',winter:'48 km di piste, il più grande della Val di Fiemme. SkiBus da casa. Attenzione: il rientro è su pista rossa.',summer:'La telecabina sale a Gardonè (1650 m): trekking sul Latemarium, Geotrekking geologico, sentieri tematici e Giro del Latemar in MTB.'},en:{name:'Ski Center Latemar',winter:'48 km of slopes, the largest in Val di Fiemme. SkiBus from home. Return run is red.',summer:'Cable car up to Gardonè (1650 m): Latemarium hikes, geological Geotrekking, themed family trails and MTB Giro del Latemar.'},de:{name:'Ski Center Latemar',winter:'48 km Pisten, das größte Skigebiet im Val di Fiemme. SkiBus ab Haus. Heimfahrtspiste ist rot.',summer:'Gondel bis Gardonè (1650 m): Latemarium-Wanderungen, Geotrekking, Familienwege und MTB Giro del Latemar.'}},
   {cat:'impianti',lng:11.6872782,lat:46.3124948,

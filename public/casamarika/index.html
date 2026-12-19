@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Casa Mattia – Guida Ospiti · Appartamenti Brigadoi</title>
+<title>Casa Marika – Guida Ospiti · Appartamenti Brigadoi</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚓</text></svg>"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&display=swap" rel="stylesheet"/>
@@ -27,10 +27,10 @@ html.has-pet .pet-only{display:block}
 /* TOP BAR */
 .topbar{position:fixed;top:0;left:0;right:0;z-index:300;height:var(--bar-h);display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:var(--navy);}
 .brand{font-family:'Fraunces',serif;font-size:.9rem;font-weight:300;color:#fff;letter-spacing:.02em;line-height:1.2;min-width:0;overflow:hidden}
-.brand small{display:block;font-family:'Inter',sans-serif;font-size:10px;font-weight:400;opacity:.6;letter-spacing:.08em;text-transform:uppercase;margin-top:1px}
+.brand small{display:block;font-family:'Inter',sans-serif;font-size:10px;font-weight:400;opacity:.6;margin-top:1px}
 .topbar-right{display:flex;align-items:center;gap:8px}
 .lang-btns{display:flex;gap:3px}
-.lang-btn{padding:3px 10px;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(255,255,255,.25);border-radius:20px;background:transparent;color:rgba(255,255,255,.7);cursor:pointer;transition:all .15s;}
+.lang-btn{padding:3px 10px;font-size:11px;font-weight:500;border:1px solid rgba(255,255,255,.25);border-radius:20px;background:transparent;color:rgba(255,255,255,.7);cursor:pointer;transition:all .15s;}
 .lang-btn.on{background:var(--green);color:#fff;border-color:var(--green)}
 
 /* MAP HERO */
@@ -72,7 +72,7 @@ html.has-pet .pet-only{display:block}
 
 /* CARDS */
 .card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:15px 17px;margin-bottom:9px}
-.clabel{font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.clabel{font-size:10.5px;font-weight:600;color:var(--muted);margin-bottom:4px}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
 @media(max-width:400px){.g2{grid-template-columns:1fr}}
 
@@ -114,7 +114,7 @@ html.has-pet .pet-only{display:block}
 .ci-btn{display:inline-flex;align-items:center;gap:5px;padding:8px 14px;background:var(--green-bg);color:var(--green-dark);border-radius:6px;text-decoration:none;font-size:13px;font-weight:500;border:1px solid var(--green);}
 .ci-btn:hover{background:var(--green);color:#fff}
 .ci-icon{font-size:19px;flex-shrink:0}
-.ci-label{font-size:10.5px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.ci-label{font-size:10.5px;color:var(--muted);font-weight:600;}
 .ci-val{font-size:.92rem;font-weight:500;margin-top:1px}
 .ci-note{font-size:11px;color:var(--muted);margin-top:2px}
 .ci-others{margin-bottom:7px}
@@ -165,7 +165,7 @@ html.has-pet .pet-only{display:block}
 /* MAPBOX */
 .mapboxgl-popup-content{font-family:'Inter',sans-serif;border-radius:8px!important;padding:12px 14px!important;box-shadow:0 4px 20px rgba(0,0,0,.15)!important;border-top:3px solid var(--green);min-width:180px;max-width:240px;}
 .pname{font-weight:600;font-size:13px;color:var(--navy);margin-bottom:3px}
-.pcat{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin-bottom:5px}
+.pcat{font-size:10px;font-weight:600;color:var(--green);margin-bottom:5px}
 .pdesc{font-size:12px;color:#555;line-height:1.5}
 .pdesc a{color:var(--green)}
 .mapboxgl-popup-close-button{font-size:16px;color:#999;right:6px;top:4px}
@@ -174,7 +174,7 @@ html.has-pet .pet-only{display:block}
 <body>
 
 <header class="topbar">
-  <div class="brand">Casa Mattia<small>Appartamenti Brigadoi</small></div>
+  <div class="brand">Casa Marika<small>Appartamenti Brigadoi</small></div>
   <div class="topbar-right">
     <div class="lang-btns">
       <button class="lang-btn on" onclick="setLang('it')">IT</button>
@@ -188,7 +188,7 @@ html.has-pet .pet-only{display:block}
   <div id="map"></div>
   <div class="map-filters">
     <button class="mf on" data-c="all" onclick="filterMap('all',this)"><span data-li="it" class="on">Tutti</span><span data-li="en">All</span><span data-li="de">Alle</span></button>
-    <button class="mf" data-c="casa" onclick="filterMap('casa',this)">🏠 Casa</button>
+    <button class="mf" data-c="casa" onclick="filterMap('casa',this)">Casa</button>
     <button class="mf" data-c="spiagge" onclick="filterMap('spiagge',this)">🏖 <span data-li="it" class="on">Spiagge</span><span data-li="en">Beaches</span><span data-li="de">Strände</span></button>
     <button class="mf" data-c="ristoranti" onclick="filterMap('ristoranti',this)">🍽 <span data-li="it" class="on">Ristoranti</span><span data-li="en">Food</span><span data-li="de">Essen</span></button>
     <button class="mf" data-c="negozi" onclick="filterMap('negozi',this)">🛒 <span data-li="it" class="on">Negozi</span><span data-li="en">Shops</span><span data-li="de">Läden</span></button>
@@ -206,14 +206,14 @@ html.has-pet .pet-only{display:block}
 
 <div class="nav-wrap">
   <div class="nav-tabs">
-    <button class="nt on" onclick="goTo('sec-arrival')"><span data-li="it" class="on">🧭 Arrivo</span><span data-li="en">🧭 Arrival</span><span data-li="de">🧭 Ankunft</span></button>
-    <button class="nt" onclick="goTo('sec-checkin')">🕒 Check-in</button>
-    <button class="nt" onclick="goTo('sec-rules')"><span data-li="it" class="on">📋 Regole</span><span data-li="en">📋 Rules</span><span data-li="de">📋 Regeln</span></button>
-    <button class="nt" onclick="goTo('sec-wifi')">📶 Wi-Fi</button>
+    <button class="nt on" onclick="goTo('sec-arrival')"><span data-li="it" class="on">Arrivo</span><span data-li="en">Arrival</span><span data-li="de">Ankunft</span></button>
+    <button class="nt" onclick="goTo('sec-checkin')">Check-in</button>
+    <button class="nt" onclick="goTo('sec-rules')"><span data-li="it" class="on">Regole</span><span data-li="en">Rules</span><span data-li="de">Regeln</span></button>
+    <button class="nt" onclick="goTo('sec-wifi')">Wi-Fi</button>
     <button class="nt" onclick="goTo('sec-casa')">🏠 <span data-li="it" class="on">La casa</span><span data-li="en">The apt</span><span data-li="de">Wohnung</span></button>
     <button class="nt" onclick="goTo('sec-beaches')">🏖 <span data-li="it" class="on">Spiagge</span><span data-li="en">Beaches</span><span data-li="de">Strände</span></button>
-    <button class="nt" onclick="goTo('sec-contacts')"><span data-li="it" class="on">📞 Contatti</span><span data-li="en">📞 Contacts</span><span data-li="de">📞 Kontakte</span></button>
-    <button class="nt" onclick="goTo('sec-review')">⭐ Review</button>
+    <button class="nt" onclick="goTo('sec-contacts')"><span data-li="it" class="on">Contatti</span><span data-li="en">Contacts</span><span data-li="de">Kontakte</span></button>
+    <button class="nt" onclick="goTo('sec-review')">Review</button>
   </div>
 </div>
 
@@ -225,19 +225,19 @@ html.has-pet .pet-only{display:block}
     <h2 class="sec-title"><span data-li="it" class="on">Arrivo & Parcheggio</span><span data-li="en">Arrival & Parking</span><span data-li="de">Ankunft & Parken</span></h2>
   </div>
   <div data-l="it" class="on">
-    <div class="card"><div class="clabel">📍 Indirizzo</div><div style="font-size:.9rem;margin-top:4px">Via Maltineddu 19C, Murta Maria, Olbia (SS)</div></div>
-    <div class="card"><div class="clabel">🚗 Parcheggio</div><div style="font-size:.9rem;margin-top:4px">Sotto la <strong>tettoia all'interno della proprietà</strong>.</div></div>
-    <a class="btn" href="https://www.google.com/maps/dir//40.8865387,9.5890972" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">🧭 Naviga verso Casa Mattia</a>
+    <div class="card"><div class="clabel">Indirizzo</div><div style="font-size:.9rem;margin-top:4px">Via dello Zenzero 16F, Murta Maria, Olbia (SS)</div></div>
+    <div class="card"><div class="clabel">Parcheggio</div><div style="font-size:.9rem;margin-top:4px">Lato <strong>sinistro del piccolo piazzale in cemento</strong> sotto casa.</div></div>
+    <a class="btn" href="https://www.google.com/maps/dir//40.88601,9.5904704" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">Naviga verso Casa Marika</a>
   </div>
   <div data-l="en">
-    <div class="card"><div class="clabel">📍 Address</div><div style="font-size:.9rem;margin-top:4px">Via Maltineddu 19C, Murta Maria, Olbia (SS)</div></div>
-    <div class="card"><div class="clabel">🚗 Parking</div><div style="font-size:.9rem;margin-top:4px">Under the <strong>covered structure on the property</strong>.</div></div>
-    <a class="btn" href="https://www.google.com/maps/dir//40.8865387,9.5890972" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">🧭 Navigate to Casa Mattia</a>
+    <div class="card"><div class="clabel">Address</div><div style="font-size:.9rem;margin-top:4px">Via dello Zenzero 16F, Murta Maria, Olbia (SS)</div></div>
+    <div class="card"><div class="clabel">Parking</div><div style="font-size:.9rem;margin-top:4px"><strong>Left side of the small cement square</strong> below the house.</div></div>
+    <a class="btn" href="https://www.google.com/maps/dir//40.88601,9.5904704" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">Navigate to Casa Marika</a>
   </div>
   <div data-l="de">
-    <div class="card"><div class="clabel">📍 Adresse</div><div style="font-size:.9rem;margin-top:4px">Via Maltineddu 19C, Murta Maria, Olbia (SS)</div></div>
-    <div class="card"><div class="clabel">🚗 Parken</div><div style="font-size:.9rem;margin-top:4px">Unter dem <strong>Überdachung auf dem Grundstück</strong>.</div></div>
-    <a class="btn" href="https://www.google.com/maps/dir//40.8865387,9.5890972" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">🧭 Zu Casa Mattia navigieren</a>
+    <div class="card"><div class="clabel">Adresse</div><div style="font-size:.9rem;margin-top:4px">Via dello Zenzero 16F, Murta Maria, Olbia (SS)</div></div>
+    <div class="card"><div class="clabel">Parken</div><div style="font-size:.9rem;margin-top:4px"><strong>Linke Seite des kleinen Betonplatzes</strong> unter dem Haus.</div></div>
+    <a class="btn" href="https://www.google.com/maps/dir//40.88601,9.5904704" target="_blank" style="background:var(--green);color:#fff;width:100%;justify-content:center;margin-top:4px">Zu Casa Marika navigieren</a>
   </div>
 </section>
 
@@ -251,25 +251,25 @@ html.has-pet .pet-only{display:block}
   <div data-l="it" class="on">
     <div class="hl">🔑 <strong>Debora vi consegnerà le chiavi</strong> al vostro arrivo. Contattatela al: <a href="tel:+393403521832" style="color:var(--green-dark);font-weight:600">+39 340 352 1832</a>.<br><small style="color:var(--muted)">Fateci sapere più o meno a che ora arrivate, il giorno prima.</small></div>
     <div class="card" style="margin-top:9px">
-      <div class="clabel">🗑️ Al check-out</div>
+      <div class="clabel">Al check-out</div>
       <div style="font-size:.9rem;margin-top:4px">La spazzatura va portata al <strong>punto di raccolta alla rotonda di Murta Maria</strong>, aperto dalle 6:00 alle 24:00. Serve il codice fiscale della proprietaria per conferire: <strong>VAIPLA64B56L378B</strong></div>
-      <div style="font-size:.85rem;margin-top:6px;color:#c0392b">⚠️ Se dovessimo occuparcene noi, è previsto un costo extra di 20€ per il servizio di smaltimento, da saldare direttamente a Debora.</div>
+      <div style="font-size:.85rem;margin-top:6px;color:#c0392b">Se dovessimo occuparcene noi, è previsto un costo extra di 20€ per il servizio di smaltimento, da saldare direttamente a Debora.</div>
     </div>
   </div>
   <div data-l="en">
     <div class="hl">🔑 <strong>Debora will hand you the keys</strong> on arrival. Reach her at: <a href="tel:+393403521832" style="color:var(--green-dark);font-weight:600">+39 340 352 1832</a>.<br><small style="color:var(--muted)">Just give us a heads-up the day before with your rough arrival time.</small></div>
     <div class="card" style="margin-top:9px">
-      <div class="clabel">🗑️ On check-out</div>
+      <div class="clabel">On check-out</div>
       <div style="font-size:.9rem;margin-top:4px">Rubbish goes to the <strong>collection point at the Murta Maria roundabout</strong>, open from 6:00 to midnight. You'll need the owner's fiscal code to drop it off: <strong>VAIPLA64B56L378B</strong></div>
-      <div style="font-size:.85rem;margin-top:6px;color:#c0392b">⚠️ If we have to take care of it ourselves, there's an extra €20 disposal fee to be paid directly to Debora.</div>
+      <div style="font-size:.85rem;margin-top:6px;color:#c0392b">If we have to take care of it ourselves, there's an extra €20 disposal fee to be paid directly to Debora.</div>
     </div>
   </div>
   <div data-l="de">
     <div class="hl">🔑 <strong>Debora übergibt Ihnen die Schlüssel</strong> bei Ankunft. Erreichbar unter: <a href="tel:+393403521832" style="color:var(--green-dark);font-weight:600">+39 340 352 1832</a>.<br><small style="color:var(--muted)">Gebt uns am Vortag kurz Bescheid, wann ihr ungefähr ankommt.</small></div>
     <div class="card" style="margin-top:9px">
-      <div class="clabel">🗑️ Beim Check-out</div>
+      <div class="clabel">Beim Check-out</div>
       <div style="font-size:.9rem;margin-top:4px">Den Müll bitte zum <strong>Sammelplatz am Kreisverkehr Murta Maria</strong> bringen, geöffnet von 6:00 bis 24:00 Uhr. Zum Entsorgen wird die Steuernummer der Eigentümerin benötigt: <strong>VAIPLA64B56L378B</strong></div>
-      <div style="font-size:.85rem;margin-top:6px;color:#c0392b">⚠️ Falls wir uns selbst darum kümmern müssen, fällt eine zusätzliche Gebühr von 20€ an, direkt an Debora zu zahlen.</div>
+      <div style="font-size:.85rem;margin-top:6px;color:#c0392b">Falls wir uns selbst darum kümmern müssen, fällt eine zusätzliche Gebühr von 20€ an, direkt an Debora zu zahlen.</div>
     </div>
   </div>
 </section>
@@ -296,7 +296,6 @@ html.has-pet .pet-only{display:block}
             <div class="ritem"><span class="ri">🛋️</span>Non fatelo salire su divani e letti</div>
             <div class="ritem"><span class="ri">🍽️</span>Non usate stoviglie o pentole della cucina come ciotola</div>
             <div class="ritem"><span class="ri">🏠</span>Non lasciatelo solo in casa</div>
-            <div class="ritem"><span class="ri">🐾</span>Raccogli sempre le deiezioni del cane dal giardino</div>
           </div>
         </div>
         <div data-l="en">
@@ -305,7 +304,6 @@ html.has-pet .pet-only{display:block}
             <div class="ritem"><span class="ri">🛋️</span>Please don't let them on sofas or beds</div>
             <div class="ritem"><span class="ri">🍽️</span>Don't use kitchen dishes or pots as food or water bowls</div>
             <div class="ritem"><span class="ri">🏠</span>Don't leave your pet alone in the apartment</div>
-            <div class="ritem"><span class="ri">🐾</span>Please clean up after your dog in the garden</div>
           </div>
         </div>
         <div data-l="de">
@@ -314,7 +312,6 @@ html.has-pet .pet-only{display:block}
             <div class="ritem"><span class="ri">🛋️</span>Bitte nicht auf Sofas oder Betten lassen</div>
             <div class="ritem"><span class="ri">🍽️</span>Kein Küchengeschirr oder Töpfe als Futter- oder Wasserschüssel verwenden</div>
             <div class="ritem"><span class="ri">🏠</span>Das Tier bitte nicht allein in der Wohnung lassen</div>
-            <div class="ritem"><span class="ri">🐾</span>Bitte Hundekot im Garten immer aufsammeln</div>
           </div>
         </div>
       </div>
@@ -323,9 +320,9 @@ html.has-pet .pet-only{display:block}
   <div class="acc-item" style="margin-bottom:12px">
     <button class="acc-trig" onclick="accToggle(this)"><span class="acc-left"><span style="font-size:18px">♻️</span><span data-li="it" class="on">Differenzia bene i rifiuti. Tocca per approfondire</span><span data-li="en">Sort your waste correctly. Tap to find out more</span><span data-li="de">Müll richtig trennen. Tippen für mehr Infos</span></span><span class="acc-chev">▼</span></button>
     <div class="acc-body"><div class="acc-inner">
-      <div data-l="it" class="on">La guida completa alla differenziata è nella <strong>porta interna del frigo</strong>.<br><br><strong>Servizio porta a porta</strong> (per soggiorni di più di una settimana): porta i bidoni fuori dal cancello sulla strada principale.<br><br><strong>Calendario raccolta:</strong><br>🗓 Martedì: plastica, vetro e umido<br>🗓 Giovedì: carta<br>🗓 Sabato: secco e umido</div>
-      <div data-l="en">The full waste sorting guide is on the <strong>inside of the fridge door</strong>.<br><br><strong>Door-to-door collection</strong> (for stays longer than one week): place the bins outside the gate on the main road.<br><br><strong>Collection schedule:</strong><br>🗓 Tuesday: plastic, glass and organic waste<br>🗓 Thursday: paper and cardboard<br>🗓 Saturday: dry waste and organic waste</div>
-      <div data-l="de">Die vollständige Anleitung zur Mülltrennung ist an der <strong>Innenseite der Kühlschranktür</strong>.<br><br><strong>Haustürabholung</strong> (bei Aufenthalten von mehr als einer Woche): Tonnen vor dem Tor auf der Hauptstraße aufstellen.<br><br><strong>Abholplan:</strong><br>🗓 Dienstag: Plastik, Glas und Biomüll<br>🗓 Donnerstag: Papier und Karton<br>🗓 Samstag: Restmüll und Biomüll</div>
+      <div data-l="it" class="on">La guida completa alla differenziata è nella <strong>porta interna del frigo</strong>.<br><br><strong>Servizio porta a porta</strong> (per soggiorni di più di una settimana): porta i bidoni fuori dall'appartamento, nell'angolo della casa sulla strada principale.<br><br><strong>Calendario raccolta:</strong><br>Martedì: plastica, vetro e umido<br>Giovedì: carta<br>Sabato: secco e umido</div>
+      <div data-l="en">The full waste sorting guide is on the <strong>inside of the fridge door</strong>.<br><br><strong>Door-to-door collection</strong> (for stays longer than one week): place the bins outside the apartment, at the corner of the building on the main road.<br><br><strong>Collection schedule:</strong><br>Tuesday: plastic, glass and organic waste<br>Thursday: paper and cardboard<br>Saturday: dry waste and organic waste</div>
+      <div data-l="de">Die vollständige Anleitung zur Mülltrennung ist an der <strong>Innenseite der Kühlschranktür</strong>.<br><br><strong>Haustürabholung</strong> (bei Aufenthalten von mehr als einer Woche): Tonnen vor dem Haus an der Gebäudeecke auf der Hauptstraße aufstellen.<br><br><strong>Abholplan:</strong><br>Dienstag: Plastik, Glas und Biomüll<br>Donnerstag: Papier und Karton<br>Samstag: Restmüll und Biomüll</div>
     </div></div>
   </div>
   <div data-l="it" class="on">
@@ -363,13 +360,13 @@ html.has-pet .pet-only{display:block}
   <div class="g2">
     <div class="card">
       <div class="clabel"><span data-li="it" class="on">Rete</span><span data-li="en">Network</span><span data-li="de">Netzwerk</span></div>
-      <div class="wval">Bilo</div>
-      <button class="cpbtn" onclick="cpText('Bilo',this)">📋 <span data-li="it" class="on">Copia</span><span data-li="en">Copy</span><span data-li="de">Kopieren</span></button>
+      <div class="wval">Zenzero</div>
+      <button class="cpbtn" onclick="cpText('Zenzero',this)">📋 <span data-li="it" class="on">Copia</span><span data-li="en">Copy</span><span data-li="de">Kopieren</span></button>
     </div>
     <div class="card">
       <div class="clabel">Password</div>
-      <div class="wval">casamattia</div>
-      <button class="cpbtn" onclick="cpText('casamattia',this)">📋 <span data-li="it" class="on">Copia</span><span data-li="en">Copy</span><span data-li="de">Kopieren</span></button>
+      <div class="wval">Lunes123</div>
+      <button class="cpbtn" onclick="cpText('Lunes123',this)">📋 <span data-li="it" class="on">Copia</span><span data-li="en">Copy</span><span data-li="de">Kopieren</span></button>
     </div>
   </div>
 </section>
@@ -381,9 +378,9 @@ html.has-pet .pet-only{display:block}
   </div>
   <div class="card" style="margin-bottom:9px">
     <div class="clabel">💧 <span data-li="it" class="on">Acqua del rubinetto</span><span data-li="en">Tap water</span><span data-li="de">Leitungswasser</span></div>
-    <div data-l="it" class="on" style="font-size:13px;margin-top:6px;line-height:1.6">L'acqua del rubinetto è sicura per uso quotidiano: doccia, denti, piatti. Per bere e cucinare, consigliamo acqua in bottiglia.</div>
-    <div data-l="en" style="font-size:13px;margin-top:6px;line-height:1.6">Tap water is safe for everyday use: shower, brushing teeth, dishes. For drinking and cooking, we recommend bottled water.</div>
-    <div data-l="de" style="font-size:13px;margin-top:6px;line-height:1.6">Leitungswasser ist sicher für den täglichen Gebrauch: Duschen, Zähneputzen, Abspülen. Zum Trinken und Kochen empfehlen wir Flaschenwasser.</div>
+    <div data-l="it" class="on" style="font-size:13px;margin-top:6px;line-height:1.6">L'acqua del rubinetto non è consigliata per bere. Usa acqua in bottiglia. Per tutto il resto (doccia, denti, piatti) va benissimo.</div>
+    <div data-l="en" style="font-size:13px;margin-top:6px;line-height:1.6">Tap water is not recommended for drinking. Use bottled water. For everything else (shower, brushing teeth, dishes) it's perfectly fine.</div>
+    <div data-l="de" style="font-size:13px;margin-top:6px;line-height:1.6">Leitungswasser nicht zum Trinken empfohlen. Zum Trinken bitte Flaschenwasser verwenden. Für alles andere (Duschen, Zähneputzen, Abwasch) völlig in Ordnung.</div>
   </div>
   <div class="card">
     <div class="clabel">❄️ <span data-li="it" class="on">Aria condizionata</span><span data-li="en">Air conditioning</span><span data-li="de">Klimaanlage</span></div>
@@ -400,71 +397,71 @@ html.has-pet .pet-only{display:block}
     <h2 class="sec-title"><span data-li="it" class="on">Spiagge vicine</span><span data-li="en">Nearby beaches</span><span data-li="de">Nahe Strände</span></h2>
   </div>
   <div data-l="it" class="on">
-    <div class="hl">🗺 Per trovare qualsiasi spiaggia: <a href="http://spiaggesardegna.eu/" target="_blank" style="color:var(--green-dark);font-weight:600">spiaggesardegna.eu</a>: cerca il nome, trovi foto, indicazioni e info di accesso. Tutte le spiagge sono anche sulla mappa qui sopra.<br><br><a href="https://spiaggesardegna.eu/spiagge-vicine-a-me" target="_blank" style="display:inline-flex;align-items:center;gap:5px;margin-top:4px;padding:8px 14px;background:var(--green);color:#fff;border-radius:6px;font-size:13px;font-weight:500;text-decoration:none">📍 Spiagge vicine a me →</a></div>
+    <div class="hl">Per trovare qualsiasi spiaggia: <a href="http://spiaggesardegna.eu/" target="_blank" style="color:var(--green-dark);font-weight:600">spiaggesardegna.eu</a>: cerca il nome, trovi foto, indicazioni e info di accesso. Tutte le spiagge sono anche sulla mappa qui sopra.<br><br><a href="https://spiaggesardegna.eu/spiagge-vicine-a-me" target="_blank" style="display:inline-flex;align-items:center;gap:5px;margin-top:4px;padding:8px 14px;background:var(--green);color:#fff;border-radius:6px;font-size:13px;font-weight:500;text-decoration:none">Spiagge vicine a me →</a></div>
     <div class="card" style="margin-bottom:9px">
-      <div class="clabel">🏖 Spiaggia Marina Maria, <span style="color:var(--green-dark)">vicina</span></div>
+      <div class="clabel">Spiaggia Marina Maria, <span style="color:var(--green-dark)">vicina</span></div>
       <div style="font-size:13.5px;margin-top:5px">Ampia e selvaggia, a pochi minuti a piedi. Amata da chi fa kitesurf e windsurf. Nessun stabilimento, naturale e silenziosa. <a href="http://bit.ly/4ll7vi5" target="_blank" style="color:var(--green)">Indicazioni →</a></div>
     </div>
     <div class="card" style="margin-bottom:9px">
-      <div class="clabel">🏖 Spiaggia di Porto Istana, <span style="color:var(--green-dark)">10 min in auto</span></div>
+      <div class="clabel">Spiaggia di Porto Istana, <span style="color:var(--green-dark)">10 min in auto</span></div>
       <div style="font-size:13.5px;margin-top:5px">Sabbia bianca, mare turchese, fondale basso: perfetta anche con bambini. Servizi, bar e noleggio disponibili. Arriva presto d'estate: il parcheggio va a ruba. <a href="http://bit.ly/4ndhJmh" target="_blank" style="color:var(--green)">Indicazioni →</a></div>
     </div>
     <div class="card" style="margin-bottom:9px">
-      <div class="clabel">🏖 Le Tre Sorelle, <span style="color:var(--green-dark)">da scoprire</span></div>
+      <div class="clabel">Le Tre Sorelle, <span style="color:var(--green-dark)">da scoprire</span></div>
       <div style="font-size:13.5px;margin-top:5px">Tre calette vicine, poco frequentate, acqua limpidissima. Ideale per chi vuole spazio e silenzio. Si arriva a piedi da sentiero. <a href="http://bit.ly/44cM8Zi" target="_blank" style="color:var(--green)">Indicazioni →</a></div>
     </div>
     <div class="card">
-      <div class="clabel">🏖 Spiaggia del Dottore, <span style="color:var(--green-dark)">gioiello nascosto</span></div>
+      <div class="clabel">Spiaggia del Dottore, <span style="color:var(--green-dark)">gioiello nascosto</span></div>
       <div style="font-size:13.5px;margin-top:5px">Una delle più belle della zona. Tranquilla, mare turchese, poca gente. Vale ogni minuto di strada. <a href="http://bit.ly/4ndWhxE" target="_blank" style="color:var(--green)">Indicazioni →</a></div>
     </div>
     <div class="card" style="margin-top:9px">
-      <div class="clabel">⛵ Isola di Tavolara</div>
+      <div class="clabel">Isola di Tavolara</div>
       <div style="font-size:13.5px;margin-top:5px">A 20 minuti in auto c'è Porto San Paolo, da dove partono i traghetti per Tavolara: mare selvaggio, natura intatta e panorami unici. Puoi anche noleggiare un gommone a Cala Finanza.</div>
     </div>
   </div>
   <div data-l="en">
-    <div class="hl">🗺 To find any beach: <a href="http://spiaggesardegna.eu/" target="_blank" style="color:var(--green-dark);font-weight:600">spiaggesardegna.eu</a>: search the name, get directions, photos and access info. All beaches are also on the map above.<br><br><a href="https://spiaggesardegna.eu/spiagge-vicine-a-me" target="_blank" style="display:inline-flex;align-items:center;gap:5px;margin-top:4px;padding:8px 14px;background:var(--green);color:#fff;border-radius:6px;font-size:13px;font-weight:500;text-decoration:none">📍 Beaches near me →</a></div>
+    <div class="hl">To find any beach: <a href="http://spiaggesardegna.eu/" target="_blank" style="color:var(--green-dark);font-weight:600">spiaggesardegna.eu</a>: search the name, get directions, photos and access info. All beaches are also on the map above.<br><br><a href="https://spiaggesardegna.eu/spiagge-vicine-a-me" target="_blank" style="display:inline-flex;align-items:center;gap:5px;margin-top:4px;padding:8px 14px;background:var(--green);color:#fff;border-radius:6px;font-size:13px;font-weight:500;text-decoration:none">Beaches near me →</a></div>
     <div class="card" style="margin-bottom:9px">
-      <div class="clabel">🏖 Marina Maria Beach, <span style="color:var(--green-dark)">closest</span></div>
+      <div class="clabel">Marina Maria Beach, <span style="color:var(--green-dark)">closest</span></div>
       <div style="font-size:13.5px;margin-top:5px">Wide and unspoilt, a short walk away. Popular with kitesurfers and windsurfers. No facilities, natural and quiet. <a href="http://bit.ly/4ll7vi5" target="_blank" style="color:var(--green)">Directions →</a></div>
     </div>
     <div class="card" style="margin-bottom:9px">
-      <div class="clabel">🏖 Porto Istana Beach, <span style="color:var(--green-dark)">10 min by car</span></div>
+      <div class="clabel">Porto Istana Beach, <span style="color:var(--green-dark)">10 min by car</span></div>
       <div style="font-size:13.5px;margin-top:5px">White sand, turquoise water, shallow sea, great with kids too. Bar, services and rentals available. Go early in summer: parking fills up fast. <a href="http://bit.ly/4ndhJmh" target="_blank" style="color:var(--green)">Directions →</a></div>
     </div>
     <div class="card" style="margin-bottom:9px">
-      <div class="clabel">🏖 Le Tre Sorelle, <span style="color:var(--green-dark)">discover it</span></div>
+      <div class="clabel">Le Tre Sorelle, <span style="color:var(--green-dark)">discover it</span></div>
       <div style="font-size:13.5px;margin-top:5px">Three little coves, rarely crowded, crystal-clear water. Ideal if you want space and silence. Reached on foot via a dirt path. <a href="http://bit.ly/44cM8Zi" target="_blank" style="color:var(--green)">Directions →</a></div>
     </div>
     <div class="card">
-      <div class="clabel">🏖 Spiaggia del Dottore, <span style="color:var(--green-dark)">hidden gem</span></div>
+      <div class="clabel">Spiaggia del Dottore, <span style="color:var(--green-dark)">hidden gem</span></div>
       <div style="font-size:13.5px;margin-top:5px">One of the most beautiful beaches in the area. Quiet, turquoise water, very few people. Worth every minute of the drive. <a href="http://bit.ly/4ndWhxE" target="_blank" style="color:var(--green)">Directions →</a></div>
     </div>
     <div class="card" style="margin-top:9px">
-      <div class="clabel">⛵ Island of Tavolara</div>
+      <div class="clabel">Island of Tavolara</div>
       <div style="font-size:13.5px;margin-top:5px">20 minutes by car to Porto San Paolo, where ferries leave for Tavolara: wild sea, untouched nature and stunning views. You can also rent a dinghy at Cala Finanza.</div>
     </div>
   </div>
   <div data-l="de">
-    <div class="hl">🗺 Strände finden: <a href="http://spiaggesardegna.eu/" target="_blank" style="color:var(--green-dark);font-weight:600">spiaggesardegna.eu</a>: Namen suchen, Wegbeschreibung, Fotos und Zugangsinformationen. Alle Strände sind auch auf der Karte oben eingezeichnet.<br><br><a href="https://spiaggesardegna.eu/spiagge-vicine-a-me" target="_blank" style="display:inline-flex;align-items:center;gap:5px;margin-top:4px;padding:8px 14px;background:var(--green);color:#fff;border-radius:6px;font-size:13px;font-weight:500;text-decoration:none">📍 Strände in meiner Nähe →</a></div>
+    <div class="hl">Strände finden: <a href="http://spiaggesardegna.eu/" target="_blank" style="color:var(--green-dark);font-weight:600">spiaggesardegna.eu</a>: Namen suchen, Wegbeschreibung, Fotos und Zugangsinformationen. Alle Strände sind auch auf der Karte oben eingezeichnet.<br><br><a href="https://spiaggesardegna.eu/spiagge-vicine-a-me" target="_blank" style="display:inline-flex;align-items:center;gap:5px;margin-top:4px;padding:8px 14px;background:var(--green);color:#fff;border-radius:6px;font-size:13px;font-weight:500;text-decoration:none">Strände in meiner Nähe →</a></div>
     <div class="card" style="margin-bottom:9px">
-      <div class="clabel">🏖 Strand Marina Maria, <span style="color:var(--green-dark)">nächstgelegen</span></div>
+      <div class="clabel">Strand Marina Maria, <span style="color:var(--green-dark)">nächstgelegen</span></div>
       <div style="font-size:13.5px;margin-top:5px">Weitläufig und unberührt, kurzer Fußweg. Beliebt bei Kitesurfern und Windsurfern. Keine Einrichtungen, natürlich und ruhig. <a href="http://bit.ly/4ll7vi5" target="_blank" style="color:var(--green)">Wegbeschreibung →</a></div>
     </div>
     <div class="card" style="margin-bottom:9px">
-      <div class="clabel">🏖 Porto Istana, <span style="color:var(--green-dark)">10 Min. mit dem Auto</span></div>
+      <div class="clabel">Porto Istana, <span style="color:var(--green-dark)">10 Min. mit dem Auto</span></div>
       <div style="font-size:13.5px;margin-top:5px">Weißer Sand, türkisfarbenes Wasser, flaches Meer, toll auch mit Kindern. Bar, Einrichtungen und Verleih vorhanden. Im Sommer früh anreisen: Parkplätze rar. <a href="http://bit.ly/4ndhJmh" target="_blank" style="color:var(--green)">Wegbeschreibung →</a></div>
     </div>
     <div class="card" style="margin-bottom:9px">
-      <div class="clabel">🏖 Le Tre Sorelle, <span style="color:var(--green-dark)">entdecken</span></div>
+      <div class="clabel">Le Tre Sorelle, <span style="color:var(--green-dark)">entdecken</span></div>
       <div style="font-size:13.5px;margin-top:5px">Drei kleine Buchten, selten überfüllt, glasklares Wasser. Ideal für Ruhe und Platz. Per Fußweg über Schotterweg erreichbar. <a href="http://bit.ly/44cM8Zi" target="_blank" style="color:var(--green)">Wegbeschreibung →</a></div>
     </div>
     <div class="card">
-      <div class="clabel">🏖 Spiaggia del Dottore, <span style="color:var(--green-dark)">verborgenes Juwel</span></div>
+      <div class="clabel">Spiaggia del Dottore, <span style="color:var(--green-dark)">verborgenes Juwel</span></div>
       <div style="font-size:13.5px;margin-top:5px">Einer der schönsten Strände der Gegend. Ruhig, türkisfarbenes Wasser, kaum Leute. Jeden Kilometer wert. <a href="http://bit.ly/4ndWhxE" target="_blank" style="color:var(--green)">Wegbeschreibung →</a></div>
     </div>
     <div class="card" style="margin-top:9px">
-      <div class="clabel">⛵ Insel Tavolara</div>
+      <div class="clabel">Insel Tavolara</div>
       <div style="font-size:13.5px;margin-top:5px">20 Minuten mit dem Auto nach Porto San Paolo, von wo Fähren nach Tavolara abfahren: wildes Meer, unberührte Natur, einzigartige Aussichten. Schlauchboot-Verleih in Cala Finanza.</div>
     </div>
   </div>
@@ -487,7 +484,7 @@ html.has-pet .pet-only{display:block}
     </div>
     <div class="ci-actions" id="mattia-actions">
       <a class="ci-btn" href="tel:+393491368343">📞 <span data-li="it" class="on">Chiama</span><span data-li="en">Call</span><span data-li="de">Anrufen</span></a>
-      <a class="ci-btn" href="https://wa.me/393491368343" target="_blank">💬 WhatsApp</a>
+      <a class="ci-btn" href="https://wa.me/393491368343" target="_blank">WhatsApp</a>
     </div>
   </div>
   <div class="ci-exp">
@@ -498,12 +495,12 @@ html.has-pet .pet-only{display:block}
     </div>
     <div class="ci-actions" id="debora-actions">
       <a class="ci-btn" href="tel:+393403521832">📞 <span data-li="it" class="on">Chiama</span><span data-li="en">Call</span><span data-li="de">Anrufen</span></a>
-      <a class="ci-btn" href="https://wa.me/393403521832" target="_blank">💬 WhatsApp</a>
+      <a class="ci-btn" href="https://wa.me/393403521832" target="_blank">WhatsApp</a>
     </div>
   </div>
   <div class="ci-others">
     <button class="ci-others-trig" id="others-trig" onclick="othersToggle()">
-      <span>👨 Andrea &amp; 👩‍🦱 Paola</span>
+      <span>Andrea &amp; 👩‍🦱 Paola</span>
       <span class="ci-others-chev">▼</span>
     </button>
     <div class="ci-others-body" id="others-body">
@@ -515,8 +512,8 @@ html.has-pet .pet-only{display:block}
             <span class="ci-arr" id="andrea-arr">▼</span>
           </div>
           <div class="ci-actions" id="andrea-actions">
-            <span data-l="it" class="on"><a class="ci-btn" href="tel:+393487600318">📞 Chiama</a></span>
-            <a class="ci-btn" href="https://wa.me/393487600318" target="_blank">💬 WhatsApp</a>
+            <span data-l="it" class="on"><a class="ci-btn" href="tel:+393487600318">Chiama</a></span>
+            <a class="ci-btn" href="https://wa.me/393487600318" target="_blank">WhatsApp</a>
           </div>
         </div>
         <div class="ci-exp">
@@ -526,8 +523,8 @@ html.has-pet .pet-only{display:block}
             <span class="ci-arr" id="paola-arr">▼</span>
           </div>
           <div class="ci-actions" id="paola-actions">
-            <span data-l="it" class="on"><a class="ci-btn" href="tel:+393492841605">📞 Chiama</a></span>
-            <a class="ci-btn" href="https://wa.me/393492841605" target="_blank">💬 WhatsApp</a>
+            <span data-l="it" class="on"><a class="ci-btn" href="tel:+393492841605">Chiama</a></span>
+            <a class="ci-btn" href="https://wa.me/393492841605" target="_blank">WhatsApp</a>
           </div>
         </div>
       </div>
@@ -564,7 +561,7 @@ html.has-pet .pet-only{display:block}
     <span data-li="de">Eine Familie aus Predazzo. Drei Apartments: eines in den Dolomiten, zwei auf Sardinien.</span>
   </p>
   <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:16px">
-    <span style="background:rgba(255,255,255,.12);padding:4px 12px;border-radius:20px;font-size:12px">⛰️ Val di Fiemme</span>
+    <span style="background:rgba(255,255,255,.12);padding:4px 12px;border-radius:20px;font-size:12px">Val di Fiemme</span>
     <span style="background:rgba(255,255,255,.12);padding:4px 12px;border-radius:20px;font-size:12px">🏖️ <span data-li="it" class="on">Sardegna</span><span data-li="en">Sardinia</span><span data-li="de">Sardinien</span></span>
   </div>
   <a href="https://appartamentibrigadoi.kross.travel" target="_blank"
@@ -630,7 +627,7 @@ function othersToggle(){const t=document.getElementById('others-trig'),b=documen
 
 // WEATHER — Olbia coordinates
 const WXI={0:'☀️',1:'🌤',2:'⛅',3:'☁️',45:'🌫',51:'🌦',53:'🌦',55:'🌧',61:'🌧',63:'🌧',65:'🌧',80:'🌦',81:'🌧',82:'⛈',95:'⛈'};
-fetch('https://api.open-meteo.com/v1/forecast?latitude=40.8865&longitude=9.5891&current=temperature_2m,windspeed_10m,weathercode,relativehumidity_2m&timezone=Europe%2FRome')
+fetch('https://api.open-meteo.com/v1/forecast?latitude=40.886&longitude=9.590&current=temperature_2m,windspeed_10m,weathercode,relativehumidity_2m&timezone=Europe%2FRome')
   .then(r=>r.json()).then(d=>{
     const c=d.current;
     document.getElementById('wxTemp').textContent=Math.round(c.temperature_2m);
@@ -641,7 +638,7 @@ fetch('https://api.open-meteo.com/v1/forecast?latitude=40.8865&longitude=9.5891&
 
 // MAP
 mapboxgl.accessToken='pk.eyJ1IjoibWF0dGlhcGludGVyIiwiYSI6ImNtbmJwMHR6MTB0a2oycHF5MHZwcmJ5N3IifQ.9D1PjZmFj61y2rr3B_mJeg';
-const map=new mapboxgl.Map({container:'map',style:'mapbox://styles/mapbox/outdoors-v12',center:[9.5891,40.8865],zoom:13,attributionControl:false});
+const map=new mapboxgl.Map({container:'map',style:'mapbox://styles/mapbox/outdoors-v12',center:[9.5898,40.8863],zoom:13,attributionControl:false});
 map.addControl(new mapboxgl.NavigationControl({showCompass:false}),'top-right');
 map.addControl(new mapboxgl.AttributionControl({compact:true}));
 
@@ -655,10 +652,10 @@ const CL={
 
 const PLACES=[
   // CASA
-  {cat:'casa',lng:9.5890972,lat:40.8865387,
-    it:{name:'Casa ❤️ Mattia',desc:'Via Maltineddu 19C. Casa vostra per questi giorni.'},
-    en:{name:'Casa ❤️ Mattia',desc:'Via Maltineddu 19C. Your home for the next few days.'},
-    de:{name:'Casa ❤️ Mattia',desc:'Via Maltineddu 19C. Ihr Zuhause für die nächsten Tage.'}},
+  {cat:'casa',lng:9.5904704,lat:40.88601,
+    it:{name:'Casa ❤️ Marika',desc:'Via dello Zenzero 16F. Casa vostra per questi giorni.'},
+    en:{name:'Casa ❤️ Marika',desc:'Via dello Zenzero 16F. Your home for the next few days.'},
+    de:{name:'Casa ❤️ Marika',desc:'Via dello Zenzero 16F. Ihr Zuhause für die nächsten Tage.'}},
   // SPIAGGE
   {cat:'spiagge',ssurl:'https://spiaggesardegna.eu/spiagge/spiaggia-marina-maria',lng:9.5862268,lat:40.8997036,
     it:{name:'Spiaggia Marina Maria',desc:'Ampia e selvaggia, ideale per kitesurf e windsurf. Nessun stabilimento. <a href="http://bit.ly/4ll7vi5" target="_blank">Indicazioni →</a>'},

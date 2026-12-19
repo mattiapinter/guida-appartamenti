@@ -1,0 +1,6 @@
+{
+  "name": "guida-appartamenti",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "html_handling": "auto-trailing-slash", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "guida.appartamentibrigadoi.it", "custom_domain": true }]
+}
